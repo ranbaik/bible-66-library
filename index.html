@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>성경 66 도서관</title>
-<meta name="description" content="성경 66권의 배경, 핵심 본문, 탐구 질문을 서가에서 꺼내 읽고 나만의 노트를 남기는 성경공부 앱입니다.">
-<meta property="og:type" content="website"><meta property="og:title" content="성경 66 도서관"><meta property="og:description" content="성경 66권의 배경, 핵심 본문, 탐구 질문을 서가에서 꺼내 읽고 나만의 노트를 남기는 성경공부 앱입니다."><meta property="og:url" content="https://ranbaik.github.io/bible-66-library/"><meta property="og:image" content="https://ranbaik.github.io/bible-66-library/og.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="성경 66권과 인물들의 이야기, 핵심 본문, 탐구 질문을 서가에서 꺼내 보고 나만의 노트를 남기는 성경공부 앱입니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="성경 66 도서관"><meta property="og:description" content="성경 66권과 인물들의 이야기, 핵심 본문, 탐구 질문을 서가에서 꺼내 보고 나만의 노트를 남기는 성경공부 앱입니다."><meta property="og:url" content="https://ranbaik.github.io/bible-66-library/"><meta property="og:image" content="https://ranbaik.github.io/bible-66-library/og.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#6b3a20"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="성경 66 도서관">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
@@ -35,10 +35,10 @@ svg.pix{shape-rendering:crispEdges;display:block}
 .tabs a[aria-current]{background:var(--sun);color:#2b1a14}.tabs svg{width:20px}.tabs a[aria-current] svg rect{fill:#2b1a14}
 .top .name{display:block;margin-right:auto}.top>.in{flex:0 0 auto;order:0;padding-left:max(16px,2.5vw)}.tabs{margin-left:auto;padding-right:max(0px,2.5vw)}
 [hidden]{display:none!important}
-@media(max-width:760px){.top{padding:0}.top>.in{flex:1;padding-right:12px}.tabs{position:fixed;inset:auto 0 0;background:var(--wood2);border-top:4px solid #3c1d0e;padding:0;margin:0;z-index:6}.tabs a{flex:1;flex-direction:column;gap:4px;padding:8px 2px;justify-content:center;font-size:13px;min-height:58px}.tabs a b{position:absolute;top:4px;left:calc(50% + 12px);line-height:1;background:var(--red);color:#fff;padding:2px 5px}.tabs a{position:relative}.tabs{padding-bottom:env(safe-area-inset-bottom)}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}#toast{bottom:80px}}
+@media(max-width:940px){.top{padding:0}.top>.in{flex:1;padding-right:12px}.tabs{position:fixed;inset:auto 0 0;background:var(--wood2);border-top:4px solid #3c1d0e;padding:0;margin:0;z-index:6}.tabs a{flex:1;flex-direction:column;gap:4px;padding:8px 2px;justify-content:center;font-size:13px;min-height:58px}.tabs a b{position:absolute;top:4px;left:calc(50% + 12px);line-height:1;background:var(--red);color:#fff;padding:2px 5px}.tabs a{position:relative}.tabs{padding-bottom:env(safe-area-inset-bottom)}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}#toast{bottom:80px}}
 </style>
 <header class="top"><div class="in"><a class="name" href="#top">성경 66 도서관</a><button class="sun" id="inst">앱 설치</button><button id="shr">공유</button></div>
-<nav class="tabs" aria-label="화면"><a href="#top"><i data-ti="3"></i>서가</a><a href="#topics"><i data-ti="9"></i>주제</a><a href="#method"><i data-ti="8"></i>공부 순서</a><a href="#my"><i data-ti="0"></i>내 서재 <b id="cnt">0</b></a></nav></header>
+<nav class="tabs" aria-label="화면"><a href="#top"><i data-ti="3"></i>서가</a><a href="#people"><i data-ti="p"></i>인물</a><a href="#topics"><i data-ti="9"></i>주제</a><a href="#method"><i data-ti="8"></i>공부 순서</a><a href="#my"><i data-ti="0"></i>내 서재 <b id="cnt">0</b></a></nav></header>
 
 <style>
 .hero{background:var(--wall);color:#fff;padding-top:26px;background-image:linear-gradient(#0003 3px,transparent 3px),linear-gradient(90deg,#0002 3px,transparent 3px);background-size:48px 24px}
@@ -83,7 +83,24 @@ svg.pix{shape-rendering:crispEdges;display:block}
 .today .in>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.today h2{font-size:17px;width:100%}.today p{font-size:19px;font-weight:700;flex:1 1 160px;line-height:1.4}.today button{background:#fff;color:#2b1a14;border-color:#2b1a14}
 </style>
 <section class="today" id="today"><div class="in"><div><h2>오늘의 본문</h2><p id="tdp"></p><button id="tdb">공부하기</button></div><div><h2>이어서 공부</h2><p id="ctp"></p><button id="ctb">열기</button></div></div></section>
-<section class="band" id="list"><div class="in"><div class="hd"><h2>전체 서가</h2><p id="n" aria-live="polite"></p></div><div class="fil" id="fil"></div><div class="grid" id="grid"></div><p id="none" hidden>찾는 책이 없습니다. 검색어를 줄이거나 <button id="reset">조건 지우기</button></p><button id="more"></button></div></section>
+<section class="band" id="list"><div class="in"><div class="hd"><h2>전체 서가</h2><p id="n" aria-live="polite"></p></div><div class="fil" id="fil"></div><div id="ph" hidden></div><div class="grid" id="grid"></div><p id="none" hidden>찾는 책이 없습니다. 검색어를 줄이거나 <button id="reset">조건 지우기</button></p><button id="more"></button></div></section>
+
+<style>
+#people{padding-bottom:clamp(36px,5vw,64px)}.ptop{background:#5a2f6b;color:#fff;padding-block:clamp(28px,4vw,48px)}.ptop .hd{align-items:center}.ptop .hd p{color:#fff}
+.ptop h3{font-size:18px;margin:0 0 10px}.line{display:flex;overflow-x:auto;gap:0;padding:4px 0 14px;scrollbar-color:var(--sun) transparent}
+.line button{flex:none;width:86px;padding:6px 4px;border:0;background:none;box-shadow:none;color:#fff;flex-direction:column;font-size:14px;position:relative}
+.line button svg{width:58px;border:3px solid #2b1a14;background:#f6dfa8}.line button+button::before{content:'';position:absolute;left:-14px;top:36px;width:28px;height:6px;background:var(--sun);z-index:0}.line button svg{position:relative;z-index:1}
+.pairs{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.pairs button{font-size:14px;color:#2b1a14;background:#fff;border-color:#2b1a14;min-height:44px}.pairs span{display:inline-flex;align-items:center;gap:6px;background:#0003;padding:6px 8px;font-size:14px}
+#pf{margin-top:28px}.pg2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px}
+@media(max-width:560px){.pairs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:10px}.pairs span{flex:none}.pg2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pc{flex-direction:column;padding:0 0 12px;gap:4px;justify-content:flex-start;box-shadow:none;text-align:center}.pc svg{width:100%;height:112px;border-bottom:3px solid var(--line);margin-bottom:6px;padding-top:8px}.pc b{font-size:17px}.pc small{font:13px/1.45 'IBM Plex Sans KR',sans-serif;color:var(--soft);padding:0 8px}.pc.on b{text-decoration:underline 4px var(--sun)}
+.era{grid-column:1/-1;font-size:20px;margin-top:14px}.era small{font:14px 'IBM Plex Sans KR',sans-serif;color:var(--soft);margin-left:8px}
+#ph{margin-bottom:18px;padding:14px;background:var(--tint)}#ph h3{font-size:16px;margin-bottom:8px}.who svg{width:26px}.who{padding:4px 10px 4px 6px}.who small{font:13px 'IBM Plex Sans KR',sans-serif;color:var(--soft)}
+.dh.per{grid-template-columns:76px 1fr auto}.dh.per svg{width:76px;background:#f6dfa8;border:3px solid #2b1a14}@media(max-width:600px){.dh.per{grid-template-columns:52px 1fr auto}.dh.per svg{display:block;width:52px}}
+</style>
+<section id="people"><div class="ptop"><div class="in"><div class="hd"><h2>성경의 인물</h2><p id="pn"></p><button class="sun" id="pr1" style="margin-left:auto">한 사람 만나기</button></div>
+<h3>약속의 계보: 아브라함에서 예수님까지 (마태복음 1장, 일부)</h3><div class="line" id="ln"></div><h3>믿음을 이어 준 사람들</h3><div class="pairs" id="prs"></div></div></div>
+<div class="in" id="pf"><input id="pq" type="search" placeholder="이름, 별명, 본문 (예: 선지자, 룻, 용서)" aria-label="인물 검색"><div class="fil" id="pe" style="margin-top:12px"></div><div class="pg2" id="pl"></div><p id="p0" hidden>찾는 인물이 없습니다. 다른 낱말로 찾아보세요.</p></div></section>
 
 <style>
 .tp{background:var(--red);color:#fff}.tp .hd p{color:#fff}
@@ -224,6 +241,108 @@ s+=r(20,38,3,12,'#5a3620')+r(18,48,7,2,'#5a3620')+r(14,30,15,6,'#5f8f55')+r(17,2
 [[41,41],[45,39],[49,42]].forEach(([x,y])=>s+=r(x,y,3,5,'#f7ead0')+r(x+1,y+2,1,1,'#7a4a2a')+r(x+2,y,1,5,'#d8bd94'));
 s+=r(32,0,2,56,'#b87742')+r(13,24,40,2,'#b87742')+r(5,56,56,4,'#d9a066')+r(5,60,56,4,'#8a5230');$('window').innerHTML=s}
 
+/* 인물: id|이름|모습|시대|별칭|소개|본문|관계|질문 */
+const ER=['태초와 족장','출애굽과 정착','사사 시대','통일 왕국','분열 왕국과 선지자','포로와 귀환','복음서','초대교회'];
+const EC=['#8f3b1f','#7c5a10','#1b6b45','#1f4f9a','#a02840','#7a3a8c','#0d6470','#b0451a'];
+const P=`adam|아담|mnb|0|첫 사람|흙으로 지음받아 동산을 맡았으나 말씀을 어기고 숨습니다.|창 2:7-25 지음받음;창 3:1-24 타락;롬 5:12-21 아담과 그리스도|eve 아내|“네가 어디 있느냐”는 물음은 무엇을 드러내나요?;바울은 왜 아담을 그리스도와 견주나요?
+eve|하와|fn|0|모든 산 자의 어머니|함께 돕는 짝으로 지음받고, 유혹과 상실을 겪으면서도 생명을 이어 갑니다.|창 2:18-25 돕는 짝;창 3:1-20 유혹과 이름;창 4:1-2 첫 자녀;창 4:25 셋을 얻음|adam 남편|뱀의 말은 하나님의 말씀을 어떻게 비틀었나요?;심판 뒤에 받은 이름에는 어떤 희망이 있나요?
+noah|노아|mtw|0|방주를 지은 의인|온 세대가 무너질 때 말씀대로 방주를 짓고 새 출발의 언약을 받습니다.|창 6:9-22 방주 명령;창 9:8-17 무지개 언약;히 11:7 믿음의 증인|adam 조상|비가 오기 전 방주를 짓는 시간은 어떤 믿음을 요구했나요?;홍수 뒤 노아의 실수(9:20-27)는 무엇을 말하나요?
+abraham|아브라함|mtw|0|믿음의 조상|갈 곳을 모른 채 떠나 약속을 붙들고, 흔들리면서도 믿음을 배워 갑니다.|창 12:1-9 부르심;창 15:1-21 언약;창 22:1-19 모리아 산;롬 4:1-25 믿음의 조상|sarah 아내;isaac 아들;hagar 이스마엘의 어머니|아브라함의 믿음은 어디서 흔들리고 어떻게 자랐나요?;그가 받은 복은 누구를 위한 것이었나요?
+sarah|사라|fv|0|약속의 어머니|웃음으로 의심하던 이가 약속의 아들을 안고 웃게 됩니다.|창 18:1-15 장막 안의 웃음;창 21:1-7 이삭의 출생;히 11:11 믿음|abraham 남편;isaac 아들;hagar 여종|18장의 웃음과 21장의 웃음은 어떻게 다른가요?;기다림이 길어질 때 사라가 택한 방법은 무엇을 낳았나요?
+hagar|하갈|fv|0|광야에서 부름받은 여종|쫓겨난 광야에서 자기를 살피시는 하나님을 만나 그분의 이름을 부릅니다.|창 16:1-16 살피시는 하나님;창 21:8-21 광야의 샘|sarah 여주인;abraham 이스마엘의 아버지|하갈은 하나님을 어떤 이름으로 불렀나요?;이 이야기는 힘없는 이를 보는 눈을 어떻게 바꾸나요?
+isaac|이삭|mtb|0|약속의 아들|아버지의 약속을 물려받아 우물을 다시 파며 다툼을 피해 갑니다.|창 22:1-14 모리아 산;창 26:12-33 우물을 다시 파다;창 27:1-40 축복|abraham 아버지;sarah 어머니;rebekah 아내;jacob 아들|이삭은 우물 다툼에 어떻게 대응했나요?;아버지의 실수가 아들에게 되풀이되는 장면을 찾아볼까요?
+rebekah|리브가|fv|0|결단의 사람|낯선 길을 선뜻 나섰고, 한 아들을 편애하며 집안의 갈등에 휘말립니다.|창 24:10-67 우물가의 만남;창 25:19-28 쌍둥이;창 27:5-17 속임수|isaac 남편;jacob 아들|24장의 리브가는 어떤 사람으로 그려지나요?;좋은 뜻과 잘못된 방법이 함께 갈 때 무엇이 남나요?
+jacob|야곱|mnb|0|이스라엘이 된 사람|속이며 살던 이가 밤새 씨름한 뒤 새 이름을 받고 형을 만납니다.|창 28:10-22 벧엘;창 32:22-32 얍복 나루;창 33:1-11 에서와 화해|isaac 아버지;rebekah 어머니;rachel 아내;leah 아내;josephot 아들;judah 아들|야곱이 속인 일과 속은 일을 나란히 적어 볼까요?;절뚝거림은 그에게 무엇을 남겼나요?
+rachel|라헬|fv|0|사랑받고도 목말랐던 아내|깊이 사랑받았지만 자녀를 간절히 구하다 길 위에서 생을 마칩니다.|창 29:1-30 야곱과의 만남;창 30:1-24 기다림;창 35:16-20 길 위의 죽음|jacob 남편;leah 언니;josephot 아들|라헬과 레아는 서로 무엇을 부러워했나요?;마 2:18은 왜 라헬의 울음을 떠올리나요?
+leah|레아|fv|0|보이지 않던 이|사랑받지 못한 자리에서 자녀의 이름에 마음을 담다가 마침내 찬송합니다.|창 29:16-35 찬송에 이르기까지;창 49:29-32 막벨라에 묻힘|jacob 남편;rachel 동생;judah 아들|네 아들의 이름은 레아의 마음이 어떻게 바뀌었음을 보여 주나요?;유다의 출생이 뒤에 어떤 뜻을 갖게 되나요?
+josephot|요셉|mnn|0|꿈꾸는 사람, 이집트 총리|팔려 간 자리에서 신실하게 살아 자기를 판 형제들을 살립니다.|창 37:1-36 팔려 가다;창 39:1-23 감옥까지;창 45:1-15 형제 앞에서;창 50:15-21 선으로 바꾸심|jacob 아버지;rachel 어머니;judah 형|‘여호와께서 함께하심’은 형통의 뜻을 어떻게 바꾸나요?;용서하기 전에 요셉은 무엇을 확인했나요?
+judah|유다|mnb|0|책임지는 형이 되다|동생을 팔자고 했던 이가 훗날 동생을 대신해 종이 되겠다고 나섭니다.|창 37:26-28 팔자는 제안;창 38:1-26 다말의 일;창 44:18-34 대신하겠습니다;창 49:8-12 축복|jacob 아버지;leah 어머니;josephot 동생|37장의 유다와 44장의 유다는 무엇이 달라졌나요?;“그가 나보다 옳다”는 말은 왜 전환점이 되나요?
+job|욥|mtw|0|까닭을 물은 의인|모든 것을 잃고도 하나님께 묻기를 멈추지 않습니다.|욥 1:1-22 상실;욥 19:23-27 구속자를 앎;욥 42:1-6 눈으로 뵘;약 5:11 인내||욥의 항의는 불신앙인가요, 신앙인가요?;하나님은 욥의 친구들에게 무엇이라 하셨나요(42:7)?
+moses|모세|mtw|1|해방의 인도자|말이 둔하다며 물러서던 이가 백성을 이끌고 하나님과 대면합니다.|출 3:1-4:17 부르심;출 14:10-31 바다 앞에서;출 32:30-34 중보기도;신 34:1-12 마지막|aaron 형;miriam 누나;joshua 후계자|모세의 다섯 번 핑계와 하나님의 대답을 짝지어 볼까요?;약속의 땅에 들어가지 못한 결말을 어떻게 읽어야 할까요?
+aaron|아론|mpw|1|첫 대제사장|모세의 입이 되어 돕지만 백성의 요구 앞에서 무너지기도 합니다.|출 4:14-16 모세의 입;출 32:1-24 금송아지;레 8:1-13 위임식;민 20:22-29 죽음|moses 동생;miriam 누나|금송아지 사건에서 아론은 어떻게 변명했나요?;실패한 사람이 제사장으로 세워졌다는 점은 무엇을 뜻하나요?
+miriam|미리암|fv|1|노래한 선지자|강가에서 동생을 지켰고 바다를 건넌 뒤 찬양을 이끌었습니다.|출 2:1-10 강가의 누이;출 15:20-21 소고 치며;민 12:1-15 비방과 징계|moses 동생;aaron 동생|미가 6:4는 미리암을 누구와 나란히 놓나요?;민수기 12장의 갈등은 무엇에 관한 것이었나요?
+joshua|여호수아|mhb|1|약속의 땅으로 이끈 이|오래 곁에서 섬기던 사람이 두려움 속에 뒤를 잇습니다.|민 14:6-9 다른 보고;수 1:1-9 강하고 담대하라;수 24:14-28 섬길 자를 택하라|moses 스승;caleb 동료;rahab 구해 준 이|“강하고 담대하라”가 되풀이된 까닭은 무엇일까요?;긴 준비 기간은 그를 어떻게 빚었나요?
+caleb|갈렙|mhw|1|여든다섯의 믿음|열 명이 못 간다 할 때 갈 수 있다고 했고, 늙어서도 산지를 구합니다.|민 13:25-14:9 정탐 보고;수 14:6-15 이 산지를|joshua 동료|갈렙은 사실을 부정했나요, 다르게 해석했나요?;나이 든 갈렙의 요청은 오늘의 시니어에게 무엇을 말하나요?
+rahab|라합|fv|1|여리고의 이방 여인|성벽 위의 집에서 정탐꾼을 숨기고 하나님의 편에 섭니다.|수 2:1-21 붉은 줄;수 6:22-25 구원받은 집;마 1:5 예수님의 족보;히 11:31 믿음|joshua 이스라엘의 지도자;boaz 아들(마 1:5)|라합은 하나님에 대해 무엇을 듣고 알았나요?;‘누가 하나님의 백성인가’라는 물음에 라합은 어떤 답이 되나요?
+deborah|드보라|fv|2|재판관이자 선지자|종려나무 아래에서 재판하며 머뭇거리는 장군을 일으킵니다.|삿 4:1-16 바락을 부르다;삿 5:1-31 드보라의 노래||바락은 왜 함께 가 달라고 했을까요?;4장 이야기와 5장 노래는 같은 일을 어떻게 달리 전하나요?
+gideon|기드온|mhb|2|숨어서 밀을 타작하던 용사|두려움 많은 사람이 삼백 명으로 이기지만 마지막에 올무를 남깁니다.|삿 6:11-40 부르심과 표징;삿 7:1-22 삼백 명;삿 8:22-27 에봇||하나님은 왜 군사 수를 줄이셨나요?;승리한 뒤 무엇이 기드온을 무너뜨렸나요?
+samson|삼손|mlb|2|힘센 나실인|큰 힘을 받았으나 자기 욕망에 끌려다니다 마지막 기도를 드립니다.|삿 13:1-25 출생;삿 16:4-22 들릴라;삿 16:23-31 마지막 기도||삼손의 약함은 어디에 있었나요?;은사와 성품은 어떤 관계일까요?
+naomi|나오미|fv|2|빈손으로 돌아온 어머니|남편과 아들들을 잃고 돌아와 룻을 통해 다시 품에 아기를 안습니다.|룻 1:1-22 마라라 부르라;룻 3:1-5 룻의 앞날;룻 4:13-17 품에 안은 아이|ruth 며느리;boaz 친족|나오미는 자기 슬픔을 하나님 앞에서 어떻게 말하나요?;1장의 ‘비어 돌아옴’은 4장에서 어떻게 채워지나요?
+ruth|룻|fv|2|신실한 이방 여인|시어머니를 떠나지 않은 사랑이 다윗의 집안으로 이어집니다.|룻 1:16-17 고백;룻 2:1-23 이삭줍기;룻 4:13-22 다윗의 계보;마 1:5 예수님의 족보|naomi 시어머니;boaz 남편;david 증손자|룻의 고백에서 ‘어머니의’가 가리키는 것들은 무엇인가요?;낯선 땅의 이방인을 맞는 법을 이 이야기에서 어떻게 배우나요?
+boaz|보아스|mtb|2|기업을 무른 친족|법이 요구하는 것보다 더 넉넉하게 밭과 마음을 엽니다.|룻 2:4-16 밭의 배려;룻 3:6-15 타작마당;룻 4:1-12 성문에서|ruth 아내;naomi 친족;rahab 어머니(마 1:5)|보아스가 룻을 보호하려고 한 구체적 행동은 무엇인가요?;그의 책임감은 이름 없는 친족과 어떻게 대조되나요?
+hannah|한나|fv|2|기도하는 어머니|말없이 입술만 움직이던 눈물의 기도가 노래로 바뀝니다.|삼상 1:1-28 서원 기도;삼상 2:1-10 한나의 노래|samuel 아들|엘리는 한나를 어떻게 오해했나요?;한나의 노래와 마리아의 노래(눅 1:46-55)는 어디가 닮았나요?
+samuel|사무엘|mlw|2|마지막 사사, 왕을 세운 선지자|어린 날 부르시는 음성을 듣고 자라 두 왕에게 기름을 붓습니다.|삼상 3:1-21 말씀하옵소서;삼상 8:1-22 왕을 구하는 백성;삼상 16:1-13 다윗에게 기름|hannah 어머니;saul 세운 왕;david 세운 왕|듣는 훈련은 사무엘의 사역에 어떻게 이어지나요?;16:7은 사무엘 자신에게 무엇을 고쳐 주었나요?
+saul|사울|mcb|3|이스라엘의 첫 왕|겸손히 시작했으나 사람의 눈과 시기심에 붙들려 무너집니다.|삼상 10:17-27 왕이 되다;삼상 15:10-31 순종이 제사보다;삼상 18:6-16 시기;삼상 31:1-13 최후|samuel 기름 부은 이;jonathan 아들;david 후계자|사울은 잘못을 지적받을 때 어떻게 반응했나요?;비교는 그의 마음을 어떻게 바꾸었나요?
+david|다윗|mcb|3|목동에서 왕으로|하나님의 마음에 맞는 사람이라 불렸고, 큰 죄 앞에서 깊이 돌이킵니다.|삼상 16:1-13 기름 부음;삼상 17:32-50 골리앗;삼하 7:1-17 다윗 언약;삼하 11:1-12:13 죄와 회개;시 51:1-19 참회시|samuel 기름 부은 이;jonathan 벗;bathsheba 아내;solomon 아들;nathan 책망한 선지자;abigail 아내|사울의 “범죄하였나이다”와 다윗의 회개는 어떻게 다른가요?;용서받은 뒤에도 남은 결과는 무엇이었나요?
+jonathan|요나단|mhb|3|자리를 내어 준 벗|왕위를 이을 사람이면서도 친구를 자기 생명처럼 아낍니다.|삼상 14:1-15 믿음의 모험;삼상 18:1-4 언약;삼상 20:1-42 화살 신호;삼하 1:17-27 다윗의 애가|saul 아버지;david 벗|요나단이 다윗에게 준 물건들은 무엇을 뜻하나요?;아버지와 친구 사이에서 그는 어떻게 처신했나요?
+abigail|아비가일|fv|3|지혜로 피를 막은 여인|성급한 남편과 분노한 다윗 사이에서 빠르고 슬기롭게 움직입니다.|삼상 25:2-42 다윗을 막아서다|david 훗날의 남편|아비가일은 어떤 순서로 다윗을 설득하나요?;분노한 사람을 멈추게 한 말은 무엇이었나요?
+bathsheba|밧세바|fv|3|상실을 지나 왕의 어머니로|왕의 권력에 삶이 무너졌지만 훗날 솔로몬의 왕위를 세우는 데 나섭니다.|삼하 11:1-27 다윗의 죄;삼하 12:15-25 상실과 솔로몬;왕상 1:11-31 왕위를 청하다|david 남편;solomon 아들;nathan 조언한 선지자|본문은 누구의 책임을 묻고 있나요?;마 1:6은 왜 ‘우리야의 아내’라고 적었을까요?
+nathan|나단|mtw|3|왕 앞에 선 선지자|이야기 하나로 왕이 스스로 자기 죄를 보게 합니다.|삼하 7:1-17 다윗 언약;삼하 12:1-15 당신이 그 사람이라;왕상 1:11-27 솔로몬을 위하여|david 왕;solomon 도운 왕|나단의 비유가 직접 꾸짖는 말보다 강했던 까닭은 무엇인가요?;권력 앞에서 진실을 말하는 지혜는 무엇일까요?
+solomon|솔로몬|mcb|3|지혜의 왕|듣는 마음을 구해 지혜를 얻었으나 나뉜 마음으로 말년을 맞습니다.|왕상 3:5-28 듣는 마음;왕상 8:22-53 성전 기도;왕상 11:1-13 돌아선 마음|david 아버지;bathsheba 어머니;nathan 도운 선지자|신 17:14-20의 왕의 규례와 솔로몬의 삶을 견주어 볼까요?;지혜로운 사람도 어떻게 길을 잃나요?
+elijah|엘리야|mlb|4|불의 선지자|갈멜 산에서 홀로 맞섰고, 지쳐 쓰러진 자리에서 세미한 소리를 듣습니다.|왕상 17:1-24 까마귀와 과부;왕상 18:20-40 갈멜 산;왕상 19:1-18 호렙 산;왕하 2:1-14 하늘로|elisha 제자|지친 엘리야에게 하나님은 무엇부터 주셨나요?;“나만 남았다”는 생각은 어떻게 바로잡히나요?
+elisha|엘리사|mnb|4|갑절의 영을 구한 제자|스승을 끝까지 따르고, 이름 없는 이들의 살림을 돌보는 기적을 행합니다.|왕상 19:19-21 부름;왕하 2:9-15 겉옷;왕하 4:1-37 과부와 수넴 여인;왕하 5:1-19 나아만|elijah 스승|엘리사의 기적은 주로 누구를 위한 것이었나요?;게하시의 이야기(왕하 5:20-27)는 무엇을 경계하나요?
+hezekiah|히스기야|mcb|4|기도로 버틴 왕|앗수르의 편지를 성전에 펴 놓고 기도하지만 자랑 앞에서는 넘어집니다.|왕하 18:1-8 개혁;왕하 19:14-37 편지를 펴 놓고;왕하 20:1-19 병과 방문객|isaiah 조언한 선지자;josiah 증손자|편지를 펴 놓은 행동은 무엇을 보여 주나요?;바벨론 사절에게 모든 것을 보여 준 일은 왜 문제가 되었나요?
+isaiah|이사야|mtw|4|“나를 보내소서”|거룩하신 하나님 앞에서 무너진 뒤 심판과 위로를 전합니다.|사 6:1-13 소명;사 7:1-17 임마누엘;왕하 19:20-34 히스기야에게|hezekiah 왕|소명 장면은 어떤 순서로 진행되나요?;듣지 않을 이들에게 보냄받는다는 것은 무슨 뜻일까요?
+hosea|호세아|mtb|4|깨어진 사랑을 산 선지자|자기 가정의 아픔으로 백성을 향한 하나님의 사랑을 전합니다.|호 1:2-9 결혼과 이름들;호 3:1-5 다시 사랑하라;호 11:1-9 놓지 못하는 사랑||자녀들의 이름은 무엇을 선언하나요?;선지자의 삶이 메시지가 된다는 것은 어떤 뜻인가요?
+amos|아모스|mtb|4|목자 출신의 고발자|직업 선지자가 아닌 농부가 정의를 잃은 예배를 꾸짖습니다.|암 5:21-24 정의를 물같이;암 7:10-17 나는 목자요||아모스가 자기 직업을 밝힌 까닭은 무엇인가요?;그가 오늘 우리 예배를 본다면 무엇을 물을까요?
+jonah|요나|mnb|4|도망간 선지자|멀리 달아나고, 순종한 뒤에도 하나님의 긍휼에 화를 냅니다.|욘 1:1-17 도망;욘 2:1-10 물고기 배 속의 기도;욘 4:1-11 박넝쿨;마 12:38-41 요나의 표적||요나는 무엇을 이미 알고 있었기에 도망했나요(4:2)?;내가 용서받지 않기를 바라는 사람은 누구인가요?
+josiah|요시야|mcn|4|말씀 앞에 옷을 찢은 왕|어린 나이에 왕이 되어 발견된 율법책 앞에서 나라를 돌이킵니다.|왕하 22:1-20 율법책 발견;왕하 23:1-25 개혁|hezekiah 증조부;jeremiah 같은 시대의 선지자|요시야는 말씀을 듣고 가장 먼저 무엇을 했나요?;개혁에도 나라가 무너진 일을 어떻게 이해할까요?
+jeremiah|예레미야|mtb|4|눈물의 선지자|거절과 매를 견디며 끝까지 말하고, 무너진 뒤에 새 언약을 전합니다.|렘 1:4-19 소명;렘 20:7-18 탄식;렘 31:31-34 새 언약;렘 38:1-13 진흙 구덩이|josiah 같은 시대의 왕|예레미야의 탄식 기도에는 어떤 솔직함이 있나요?;성과가 없는 사역을 버티게 한 것은 무엇이었나요?
+ezekiel|에스겔|mtb|5|포로지의 파수꾼|강가 포로들 곁에서 환상을 보고 온몸으로 메시지를 보입니다.|겔 1:1-28 보좌 환상;겔 3:16-21 파수꾼;겔 37:1-14 마른 뼈||하나님의 영광이 포로지에 나타났다는 것은 어떤 소식이었나요?;파수꾼의 책임은 어디까지인가요?
+daniel|다니엘|mnb|5|제국 속의 신실함|왕들이 바뀌는 동안 자리를 지키며 하루 세 번 창을 엽니다.|단 1:8-21 뜻을 정하여;단 2:17-28 비밀을 푸심;단 6:1-23 사자 굴;단 9:1-19 회개 기도||다니엘이 타협한 것과 하지 않은 것을 나누어 볼까요?;‘전에 하던 대로’(6:10)라는 말은 무엇을 보여 주나요?
+zerubbabel|스룹바벨|mtb|5|성전을 다시 세운 총독|첫 귀환 무리를 이끌고 방해 속에서 성전을 짓습니다.|스 3:1-13 제단과 기초;학 2:1-9 굳세게 하라;슥 4:6-10 영으로 되리라||공사가 멈춘 이유는 바깥과 안에서 각각 무엇이었나요?;‘작은 일의 날’(슥 4:10)은 어떤 격려인가요?
+esther|에스더|fc|5|이때를 위한 왕비|두려움을 안고 금식한 뒤 왕 앞에 나아가 동족을 구합니다.|에 2:5-18 왕비가 되다;에 4:1-17 죽으면 죽으리이다;에 7:1-10 잔치에서|mordecai 사촌이자 양육자|에스더의 태도는 4장에서 어떻게 바뀌나요?;그가 때를 고르고 준비한 방법은 무엇이었나요?
+mordecai|모르드개|mtb|5|성문 곁의 사람|절하지 않는 신념으로 위기를 맞고, 에스더를 일깨웁니다.|에 3:1-6 절하지 않다;에 4:13-14 이때를 위함;에 6:1-13 뒤집힌 영광|esther 사촌, 딸처럼 기른 이|4:14의 말은 위협인가요, 초대인가요?;이름 없이 한 선행은 어떻게 기억되었나요?
+ezra|에스라|mpb|5|말씀을 결심한 학자|연구하고 살고 가르치기로 마음을 정해 공동체를 말씀 위에 세웁니다.|스 7:6-10 세 가지 결심;스 9:5-15 회개 기도;느 8:1-12 율법 낭독|nehemiah 동역자|연구, 실천, 가르침의 순서가 바뀌면 어떻게 될까요?;느 8장에서 백성이 울다가 기뻐한 까닭은 무엇인가요?
+nehemiah|느헤미야|mtb|5|기도하는 기획자|왕의 술 맡은 자리에서 폐허의 소식을 듣고 울며 계획을 세웁니다.|느 1:1-11 울며 기도하다;느 2:1-18 왕 앞에서;느 4:1-23 한 손에 일을;느 5:1-19 총독의 녹을 사양|ezra 동역자|긴 기도와 짧은 기도(2:4)는 언제 쓰였나요?;반대에 부딪힐 때 그가 쓴 방법을 적어 볼까요?
+jesus|예수님|x|6|그리스도, 하나님의 아들|하나님 나라를 전하시고 십자가에서 죽으시고 다시 살아나신 분으로 증언됩니다.|막 1:14-15 첫 선포;마 5:1-12 팔복;요 13:1-17 발 씻김;막 15:33-39 십자가;눅 24:13-35 엠마오 길;빌 2:5-11 낮아지심|mary 어머니;johnb 길을 예비한 이;peter 제자;maryma 부활의 증인|“너희는 나를 누구라 하느냐”에 뭐라고 답하겠습니까?;네 복음서는 예수님을 각각 어떤 모습으로 그리나요?
+mary|마리아|fv|6|“말씀대로 이루어지이다”|두려운 소식 앞에 자신을 드리고, 십자가 곁까지 아들을 따라갑니다.|눅 1:26-38 수태고지;눅 1:46-55 마리아의 노래;요 2:1-11 가나 혼인 잔치;요 19:25-27 십자가 곁|jesus 아들;josephnt 남편|마리아의 노래는 세상의 질서를 어떻게 뒤집나요?;‘마음에 두고 생각했다’는 말은 언제 나오나요?
+josephnt|요셉(나사렛)|mtb|6|말없이 순종한 의인|드러내지 않고 마리아를 지키고, 한밤에 일어나 가족을 피신시킵니다.|마 1:18-25 꿈과 순종;마 2:13-23 이집트로|mary 아내;jesus 아들|마태는 요셉을 왜 ‘의로운 사람’이라 했을까요?;요셉의 말이 한마디도 기록되지 않은 점은 무엇을 느끼게 하나요?
+johnb|세례 요한|mlb|6|광야의 소리|사람들이 자기에게 몰릴 때 더 크신 분을 가리키고 작아집니다.|눅 3:1-18 회개의 선포;요 1:19-34 어린양을 가리키다;요 3:22-30 그는 흥하여야;마 11:2-11 감옥의 질문|jesus 가리킨 분|요한은 직업별로 어떤 열매를 말했나요?;감옥에서 던진 질문에 예수님은 어떻게 답하셨나요?
+peter|베드로|mnw|6|반석이라 불린 어부|앞장서 고백하고 앞장서 넘어지지만, 다시 맡기시는 사랑을 받습니다.|눅 5:1-11 깊은 데로;마 16:13-23 고백과 책망;눅 22:54-62 부인;요 21:15-19 내 양을 먹이라;행 2:14-41 오순절 설교|andrew 형제;jesus 주님;john 동료;cornelius 만난 이방인|세 번의 부인과 세 번의 물음은 어떻게 이어지나요?;베드로의 약점은 어떻게 쓰임으로 바뀌었나요?
+andrew|안드레|mnb|6|데려오는 사람|드러나지 않지만 형제와 아이와 이방인을 예수님께 데려옵니다.|요 1:35-42 형을 데려오다;요 6:5-13 보리떡 아이;요 12:20-22 헬라인들|peter 형제;jesus 주님|안드레가 나올 때마다 하는 일은 무엇인가요?;내 곁에서 이런 역할을 해 준 사람은 누구인가요?
+james|야고보(세베대의 아들)|mnb|6|우레의 아들|형제와 함께 높은 자리를 구하던 이가 사도 가운데 먼저 순교합니다.|막 1:19-20 부름;막 10:35-45 높은 자리;행 12:1-2 순교|john 형제;peter 동료|두 형제가 구한 것과 예수님이 주신 답은 무엇인가요?;섬김은 ‘크다’는 말을 어떻게 바꾸나요?
+john|요한|mnn|6|사랑을 전한 제자|우레 같던 성품의 제자가 전통에서는 사랑의 사도로 기억됩니다.|막 1:19-20 부름;막 3:17 우레의 아들;행 4:13-20 담대함;갈 2:9 교회의 기둥|james 형제;peter 동료;jesus 주님|눅 9:51-56의 요한은 어떤 모습인가요?;‘예수께서 사랑하신 제자’는 누구라고 보며, 왜 이름을 밝히지 않았을까요?
+matthew|마태|mtb|6|세관에서 일어난 사람|손가락질받던 자리에서 부름받고 곧바로 잔치를 엽니다.|마 9:9-13 나를 따르라;눅 5:27-32 레위의 잔치|jesus 주님|마태가 동료 세리들을 초대한 일은 무엇을 뜻하나요?;‘긍휼을 원하고 제사를 원하지 아니한다’는 어디서 온 말인가요?
+thomas|도마|mnb|6|정직하게 물은 제자|보지 않고는 믿을 수 없다던 이가 가장 높은 고백에 이릅니다.|요 11:14-16 함께 죽으러;요 14:1-7 길을 어찌 알겠사옵나이까;요 20:24-29 나의 주 나의 하나님|jesus 주님|예수님은 도마의 의심을 어떻게 대하셨나요?;질문하는 신앙은 공동체에 어떤 유익이 있나요?
+judas|가룟 유다|mnb|6|은 삼십의 제자|가까이 있었으나 스승을 넘겨주고 후회 속에 무너집니다.|마 26:14-25 은 삼십;요 13:21-30 떡 조각;마 27:3-10 후회|jesus 스승;peter 함께한 제자|유다의 후회와 베드로의 통곡은 어디서 갈라졌나요?;예수님은 유다를 끝까지 어떻게 대하셨나요?
+maryma|막달라 마리아|fv|6|부활의 첫 증인|고침받아 따랐고, 빈 무덤 앞에서 울다가 자기 이름을 듣습니다.|눅 8:1-3 따르며 섬기다;막 15:40-41 십자가를 지켜봄;요 20:1-18 내가 주를 보았다|jesus 주님|마리아는 언제 예수님을 알아보았나요?;첫 증인이 여성이었다는 점은 당시에 어떤 뜻이었을까요?
+martha|마르다|fv|6|섬기며 고백한 언니|분주한 손으로 맞이하고, 슬픔 속에서 또렷하게 믿음을 고백합니다.|눅 10:38-42 분주함;요 11:17-27 믿음의 고백;요 12:1-2 다시 섬김|marybe 동생;lazarus 오빠 또는 남동생;jesus 주님|마르다의 고백(요 11:27)과 베드로의 고백을 견주어 볼까요?;예수님이 짚으신 문제는 일이었나요, 염려였나요?
+marybe|베다니의 마리아|fv|6|발치에 앉은 제자|말씀을 듣고, 값진 향유를 아낌없이 붓습니다.|눅 10:38-42 발치에 앉아;요 11:28-35 함께 우심;요 12:1-8 향유|martha 언니;lazarus 오빠 또는 남동생;jesus 주님|발치에 앉는 것은 당시 어떤 관계를 뜻했나요?;향유를 낭비라고 한 사람은 누구였나요?
+lazarus|나사로|mnb|6|무덤에서 불려 나온 벗|말은 한마디도 남지 않았지만 그의 살아남이 많은 이를 움직입니다.|요 11:1-44 나사로야 나오라;요 12:9-11 표적이 된 사람|martha 누이;marybe 누이;jesus 벗|예수님은 살리실 것이면서 왜 우셨을까요?;이 표적은 십자가로 가는 길에서 어떤 구실을 하나요?
+nicodemus|니고데모|mpw|6|밤에 찾아온 선생|어둠 속에서 묻던 이가 마침내 낮에 시신을 모시러 나옵니다.|요 3:1-21 밤의 대화;요 7:45-52 조심스런 변호;요 19:38-42 몰약과 침향|jesus 찾아간 분|세 장면에서 니고데모는 어떻게 달라지나요?;‘밤’은 요한복음에서 어떤 뜻을 띠나요?
+samaritan|사마리아 여인|fv|6|우물가의 증인|한낮에 홀로 물 길으러 왔다가 물동이를 두고 마을로 달려갑니다.|요 4:1-42 우물가의 대화|jesus 만난 분|대화는 물에서 시작해 어디까지 나아가나요?;니고데모(3장)와 이 여인(4장)을 나란히 놓으면 무엇이 보이나요?
+zacchaeus|삭개오|mtb|6|나무 위의 세리장|부자였으나 외로웠던 이가 불러 주신 이름에 삶을 되돌립니다.|눅 19:1-10 오늘 네 집에|jesus 만난 분|예수님의 방문이 먼저였나요, 삭개오의 결심이 먼저였나요?;회개는 그의 재산을 어떻게 바꾸었나요?
+pilate|본디오 빌라도|mnn|6|손을 씻은 총독|죄를 찾지 못했다고 하면서도 군중의 압력에 판결을 내줍니다.|요 18:28-40 진리가 무엇이냐;마 27:11-26 손을 씻다|jesus 재판받은 분|빌라도는 몇 번이나 죄가 없다고 말했나요?;책임을 피하는 태도는 오늘 어떤 모습으로 나타나나요?
+stephen|스데반|mnn|7|첫 순교자|식탁을 섬기던 일꾼이 역사를 풀어 증언하고 용서를 빌며 숨집니다.|행 6:1-15 일곱 일꾼;행 7:1-60 설교와 순교|philip 함께 뽑힌 일꾼;paul 현장에 있던 청년|스데반의 마지막 말은 예수님의 어떤 말씀을 닮았나요?;그의 죽음은 교회에 어떤 변화를 불러왔나요(8:1-4)?
+philip|빌립(전도자)|mnb|7|길 위의 전도자|사마리아로, 다시 광야 길로 이끌려 한 사람에게 복음을 풀어 줍니다.|행 6:1-6 일곱 일꾼;행 8:4-13 사마리아;행 8:26-40 에티오피아 내시;행 21:8-9 예언하는 딸들|stephen 함께 뽑힌 일꾼|빌립은 내시에게 어떤 질문으로 다가갔나요?;큰 무리를 두고 한 사람에게 가라는 명령은 무엇을 말하나요?
+paul|바울|mnb|7|이방인의 사도|박해하던 이가 빛 앞에 엎드린 뒤 먼 길을 다니며 교회를 세웁니다.|행 9:1-19 다메섹 길;행 17:16-34 아테네;고후 11:23-12:10 약함의 자랑;빌 3:4-14 푯대;딤후 4:6-8 달려갈 길|barnabas 이끌어 준 동역자;silas 동역자;timothy 믿음의 아들;luke 동행한 의사;priscilla 동역자;onesimus 믿음의 아들|바울은 회심 이야기를 청중에 따라 어떻게 다르게 말하나요(행 9, 22, 26장)?;그가 편지에서 이름을 부르는 동역자를 세어 볼까요?
+barnabas|바나바|mtb|7|위로의 아들|모두가 꺼리던 사울을 데려오고, 실패한 마가에게 다시 기회를 줍니다.|행 4:36-37 밭을 팔아;행 9:26-28 사울을 소개하다;행 11:19-26 안디옥;행 15:36-41 마가를 위하여|paul 동역자;mark 생질(골 4:10)|바나바가 곁을 지킨 사람들은 뒤에 어떻게 되었나요?;바울과의 다툼에서 누가 옳았다고 보나요?
+mark|마가|mnn|7|다시 일어선 동역자|도중에 돌아가 실망을 주었지만, 훗날 유익한 사람이라 불립니다.|행 12:12 어머니의 집;행 13:13 돌아가다;행 15:36-41 다툼의 이유;딤후 4:11 나의 일에 유익하니라|barnabas 친척;paul 동역자;peter 믿음의 아버지(벧전 5:13)|마가가 회복되기까지 누가 어떤 일을 했나요?;실수한 사람에게 우리는 두 번째 기회를 주나요?
+silas|실라|mnb|7|한밤중에 노래한 사람|매 맞고 갇힌 밤에 바울과 함께 찬송합니다.|행 15:22-33 편지를 전하다;행 16:16-34 빌립보 감옥|paul 동역자|감옥 문이 열렸는데도 왜 나가지 않았을까요?;간수는 무엇을 보고 물었을까요?
+timothy|디모데|mnn|7|믿음을 물려받은 젊은이|외할머니와 어머니의 믿음을 이어받아 바울의 신실한 동역자가 됩니다.|행 16:1-5 합류;빌 2:19-24 뜻을 같이하여;딤전 4:12-16 본이 되라;딤후 1:3-7 외조모와 어머니|paul 믿음의 아버지|디모데의 믿음은 어떤 사람들을 거쳐 왔나요?;바울은 그의 젊음과 두려움에 무엇이라 말하나요?
+luke|누가|mnb|7|기록한 의사|자세히 살펴 차례대로 쓰고, 마지막까지 바울 곁에 남습니다.|눅 1:1-4 차례대로 써 보내다;행 16:10-17 ‘우리’의 등장;골 4:14 사랑을 받는 의사;딤후 4:11 누가만 나와 함께|paul 동행한 사도|누가는 자기 글쓰기 방법을 어떻게 설명하나요?;‘우리’라는 말이 나오는 구간을 찾아볼까요?
+lydia|루디아|fv|7|빌립보 교회의 문을 연 상인|자색 옷감 장수가 마음을 열고 자기 집을 엽니다.|행 16:11-15 강가의 기도처;행 16:40 루디아의 집|paul 전도자|루디아의 직업과 집은 교회에 어떻게 쓰였나요?;‘주께서 마음을 여셨다’는 표현은 무엇을 뜻하나요?
+priscilla|브리스길라와 아굴라|fv|7|천막 짓는 부부 동역자|일터와 집을 함께 열고, 뛰어난 설교자를 조용히 더 가르칩니다.|행 18:1-4 천막 짓는 일;행 18:24-28 아볼로를 데려다가;롬 16:3-5 목숨을 내놓은 이들|paul 동역자;apollos 가르친 이|아내의 이름이 먼저 나오는 곳이 많은 까닭은 무엇일까요?;이 부부가 아볼로를 도운 방식에서 무엇을 배우나요?
+apollos|아볼로|mnb|7|말씀에 능한 학자|열정과 학식이 있으면서도 더 배우기를 마다하지 않습니다.|행 18:24-28 더 정확하게;고전 3:4-9 물을 준 사람|priscilla 가르쳐 준 부부;paul 동역자|아볼로가 더 배워야 했던 것은 무엇이었나요?;바울은 지도자를 둘러싼 편 가르기를 어떻게 다루나요?
+cornelius|고넬료|mhb|7|경건한 백부장|기도하던 이방인 장교의 집에서 교회의 경계가 넓어집니다.|행 10:1-48 두 개의 환상;행 11:1-18 베드로의 보고|peter 찾아온 사도|이 이야기에서 바뀐 사람은 고넬료인가요, 베드로인가요?;우리가 ‘속되다’고 여기는 경계는 무엇인가요?
+jamesj|야고보(주의 형제)|mtw|7|예루살렘 교회의 기둥|처음에는 믿지 않던 형제가 부활하신 주를 만나고 교회의 갈등을 풀어 냅니다.|요 7:3-5 믿지 않던 형제들;고전 15:7 야고보에게 보이심;행 15:13-21 회의의 결론;갈 2:9 교회의 기둥|jesus 형제;paul 만난 사도;peter 동료|야고보는 회의에서 어떤 근거로 결론을 내렸나요?;가장 가까운 가족에게 믿음을 전하기 어려운 까닭은 무엇일까요?
+phoebe|뵈뵈|fv|7|겐그레아 교회의 일꾼|여러 사람을 도운 후원자로, 로마서와 함께 추천받습니다.|롬 16:1-2 추천의 말|paul 추천한 사도|바울은 뵈뵈를 어떤 말들로 소개하나요?;‘일꾼(디아코노스)’을 번역본마다 어떻게 옮겼는지 견주어 볼까요?
+onesimus|오네시모|mnn|7|종에서 형제로|주인을 떠났던 종이 복음 안에서 사랑받는 형제로 돌아갑니다.|몬 1:8-20 형제로 받으라;골 4:7-9 신실한 형제|paul 믿음의 아버지|이름의 뜻(유익한)으로 바울은 어떤 말놀이를 하나요?;그를 받아들이는 일은 빌레몬에게 무엇을 요구했나요?`.split('\n').map((l,i)=>{const a=l.split('|'),k=a[6].split(';');return{i,id:a[0],n:a[1],lk:a[2],e:+a[3],r:a[4],s:a[5],k,w:a[7]?a[7].split(';').map(x=>{const j=x.indexOf(' ');return[x.slice(0,j),x.slice(j+1)]}):[],q:a[8].split(';'),b:[...new Set(k.map(x=>x.split(' ')[0]))]}});
+const PB={};P.forEach(p=>PB['p_'+p.id]=p);const pk=id=>PB['p_'+id];
+P.forEach(p=>p.w.forEach(([id])=>{const o=pk(id);if(!o.w.some(x=>x[0]===p.id))(o.rv??=[]).push(p.id)}));
+/* 픽셀 초상. 예수님은 얼굴 대신 십자가와 빛으로 나타냅니다. */
+function face(p){const g=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`,V=s=>`<svg class="pix" viewBox="0 0 16 16" aria-hidden="true">${s}</svg>`;
+if(p.lk==='x')return V(g(0,0,16,16,'#ffe9a8')+g(2,2,12,12,'#fff3cf')+g(7,2,2,12,'#8a5230')+g(4,5,8,2,'#8a5230'));
+const f=p.lk[0]==='f',hd=p.lk[1],bd=f?'n':p.lk[2],sk=['#e0ac7e','#cf9565','#b97f52'][p.i%3],hr=bd==='w'?'#dcdcdc':['#3a2418','#2b1a14','#5a3620'][p.i%3],rb=['#2a5fa8','#a02840','#1b6b45','#7c5a10','#6b4a9a','#b0451a','#0d6470'][(p.i*3+p.e)%7],cl=['#f2ead6','#d9b36a','#c98a86','#8fb3c9'][p.i%4];
+let s=g(3,12,10,4,rb)+g(7,12,2,4,'#fff5')+g(7,11,2,2,sk)+g(5,4,6,7,sk);
+if(f){s=g(4,3,8,9,hr)+s;if(hd==='n')s+=g(4,2,8,2,hr)+g(4,4,1,8,hr)+g(11,4,1,8,hr);else if(hd==='c')s+=g(4,3,8,2,hr)+g(5,1,1,2,'#ffd24a')+g(7,0,2,3,'#ffd24a')+g(10,1,1,2,'#ffd24a')+g(5,2,6,1,'#ffd24a');else s+=g(4,2,8,2,cl)+g(3,3,2,10,cl)+g(11,3,2,10,cl)+g(5,4,6,1,hr)}
+else{s+=g(5,3,6,2,hr)+g(4,4,1,3,hr)+g(11,4,1,3,hr);if(hd==='l')s=g(3,3,10,9,hr)+s;if(hd==='t')s+=g(4,2,8,2,cl)+g(4,4,8,1,'#0003')+g(3,3,1,8,cl)+g(12,3,1,8,cl);if(hd==='p')s+=g(4,1,8,3,'#fff')+g(4,3,8,1,'#d9b36a');if(hd==='h')s+=g(4,2,8,2,'#aab4b8')+g(7,1,2,1,'#c42a45')+g(4,4,1,4,'#aab4b8')+g(11,4,1,4,'#aab4b8');if(hd==='c')s+=g(5,1,1,2,'#ffd24a')+g(7,1,2,2,'#ffd24a')+g(10,1,1,2,'#ffd24a')+g(5,3,6,1,'#ffd24a');
+if(bd!=='n')s+=g(5,8,6,1,hr)+g(5,9,6,2,hr)+g(6,11,4,1,hr)}
+s+=g(6,6,1,1,'#1d1512')+g(9,6,1,1,'#1d1512')+g(7,9,2,1,'#8a3b34');return V(s)}
+const who=(id,t)=>{const p=pk(id);return`<button class="who" data-w="${id}">${face(p)}${p.n}${t?` <small>${t}</small>`:''}</button>`};
+const ok=c=>by[c]||PB[c];
+
 /* 상태와 저장 */
 let S={};try{S=JSON.parse(localStorage.getItem('bible66')||'{}')||{}}catch{}
 let F={g:-1,l:0,t:'',o:0,q:''},lim=18,col=null,cur=null,busy={},timers={};
@@ -243,23 +362,24 @@ $('fil').innerHTML=seg('g','구분',[[-1,'전체'],[10,'구약'],[11,'신약'],.
 function list(){let L=B.filter(hit);const on=new Set(L.map(b=>b.c));if(F.o===1)L.sort((a,b)=>a.n.localeCompare(b.n,'ko'));if(F.o===2)L.sort((a,b)=>a.ch-b.ch||a.i-b.i);
 $('n').textContent=`${L.length}권, 모두 ${L.reduce((a,b)=>a+b.ch,0).toLocaleString()}장`;
 $('grid').innerHTML=L.slice(0,lim).map(b=>`<article class="bk"><button class="cv" data-b="${b.c}" style="background:${G[b.g][1]}" aria-label="${b.n} 열기">${b.ab}${IC[b.g]}<span>${b.ch}장</span></button><div><h3>${b.n}</h3><small>${G[b.g][0]} · ${b.t.join(', ')}</small><p>${b.s}</p><button class="sv" data-s="${b.c}" aria-pressed="${!!S[b.c]?.s}">${S[b.c]?.s?'담았음':'서재에 담기'}</button></div></article>`).join('');
+const Q=F.q?P.filter(p=>p.n.includes(F.q)||F.q.length>1&&p.r.includes(F.q)):[];$('ph').hidden=!Q.length;$('ph').innerHTML=Q.length?`<h3>인물</h3><div class="rowb">${Q.slice(0,8).map(p=>who(p.id)).join('')}</div>`:'';
 $('none').hidden=!!L.length;$('more').hidden=L.length<=lim;$('more').textContent=`더 보기 (${L.length-lim}권 남음)`;
 document.querySelectorAll('.sp').forEach(e=>{e.classList.toggle('dim',!on.has(e.dataset.b));e.classList.toggle('on',!!S[e.dataset.b]?.s)});
 document.querySelectorAll('[data-k]').forEach(e=>e.setAttribute('aria-pressed',String(F[e.dataset.k])===e.dataset.v))}
 $('tg').innerHTML=T.map(t=>`<article><h3>${t[0]}</h3><p>${t[1]}</p><div class="path">${t[2].split(' ').map(a=>`<button data-b="${ba[a].c}" style="background:${G[ba[a].g][1]}">${ba[a].n}</button>`).join('')}</div></article>`).join('');
 
 /* 내 서재 */
-function mine(){const L=B.filter(b=>has(b.c)),d=B.filter(b=>S[b.c]?.d).length;$('cnt').textContent=L.length;$('mt').textContent=`66권 가운데 ${d}권을 다 읽었습니다.`;
+function mine(){const L=B.filter(b=>has(b.c)),d=B.filter(b=>S[b.c]?.d).length;const M=P.filter(p=>has('p_'+p.id));$('cnt').textContent=L.length+M.length;$('mt').textContent=`66권 가운데 ${d}권을 다 읽었습니다.`;
 $('pg').innerHTML=G.map((g,i)=>{const A=B.filter(b=>b.g===i),n=A.filter(b=>S[b.c]?.d).length;return`<div><span>${g[0]}</span><span>${n}/${A.length}</span><i><u style="width:${n/A.length*100}%;background:${g[1]}"></u></i></div>`}).join('');
-$('mine').innerHTML=L.length?L.map(b=>{const s=S[b.c],n=s.o||s.i||s.a;return`<div class="mi"><i style="background:${G[b.g][1]}"></i><div><h3>${b.n}${s.d?' (다 읽음)':''}</h3><p>${n?esc(String(n).slice(0,140)):'아직 노트가 없습니다. 열어서 관찰부터 적어 보세요.'}</p></div><button data-b="${b.c}">열기</button></div>`}).join(''):'<p>아직 비어 있습니다. 책을 담거나 노트를 쓰면 여기에 꽂힙니다.</p>';
-$('cp').disabled=$('dl').disabled=!L.length}
-const md=()=>'# 내 성경 연구 노트\n\n'+B.filter(b=>has(b.c)).map(b=>{const s=S[b.c];return`## ${b.n}${s.d?' (다 읽음)':''}\n\n### 관찰\n${s.o||''}\n\n### 해석\n${s.i||''}\n\n### 적용\n${s.a||''}\n`}).join('\n');
-const all=()=>{list();mine();cont()};
+$('mine').innerHTML=L.length+M.length?M.map(p=>{const n=S['p_'+p.id].o;return`<div class="mi"><i style="background:${EC[p.e]}"></i><div><h3>${p.n}</h3><p>${n?esc(String(n).slice(0,140)):p.r}</p></div><button data-w="${p.id}">열기</button></div>`}).join('')+L.map(b=>{const s=S[b.c],n=s.o||s.i||s.a;return`<div class="mi"><i style="background:${G[b.g][1]}"></i><div><h3>${b.n}${s.d?' (다 읽음)':''}</h3><p>${n?esc(String(n).slice(0,140)):'아직 노트가 없습니다. 열어서 관찰부터 적어 보세요.'}</p></div><button data-b="${b.c}">열기</button></div>`}).join(''):'<p>아직 비어 있습니다. 책이나 인물을 담거나 노트를 쓰면 여기에 꽂힙니다.</p>';
+$('cp').disabled=$('dl').disabled=!(L.length+M.length)}
+const md=()=>'# 내 성경 연구 노트\n\n'+B.filter(b=>has(b.c)).map(b=>{const s=S[b.c];return`## ${b.n}${s.d?' (다 읽음)':''}\n\n### 관찰\n${s.o||''}\n\n### 해석\n${s.i||''}\n\n### 적용\n${s.a||''}\n`}).join('\n')+P.filter(p=>has('p_'+p.id)).map(p=>`\n## 인물: ${p.n}\n\n${S['p_'+p.id].o||''}\n`).join('');
+const all=()=>{list();mine();cont();folk()};
 /* 화면 전환, 오늘의 본문, 이어서 공부 */
 let view='top',last='';try{last=localStorage.getItem('bible66-last')||''}catch{}
-const VW={top:[document.querySelector('.hero'),$('today'),$('list')],topics:[$('topics')],method:[$('method')],my:[$('my')]};
+const VW={top:[document.querySelector('.hero'),$('today'),$('list')],people:[$('people')],topics:[$('topics')],method:[$('method')],my:[$('my')]};
 function show(v){const ch=v!==view;view=v;for(const k in VW)VW[k].forEach(e=>e.hidden=k!==v);document.querySelectorAll('.tabs a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(ch)scrollTo(0,0)}
-document.querySelectorAll('[data-ti]').forEach(e=>e.innerHTML=IC[e.dataset.ti]);
+document.querySelectorAll('[data-ti]').forEach(e=>e.innerHTML=e.dataset.ti==='p'?px('..xxxx..|.xxxxxx.|.xxxxxx.|..xxxx..|...xx...|.xxxxxx.|xxxxxxxx|xxxxxxxx'.split('|')):IC[e.dataset.ti]);
 const KP=B.flatMap(b=>b.k.map(k=>[b,k]));let tb;
 function today(){const n=new Date(),[b,k]=KP[Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5)*97%KP.length];tb=b.c;$('tdp').textContent=b.n+' '+k}
 function cont(){const c=by[last]?last:Object.keys(S).filter(c=>by[c]&&has(c)).sort((a,b)=>(S[b].t||0)-(S[a].t||0))[0];$('ctp').textContent=c?by[c].n+(S[c]?.d?' (다 읽음)':''):'첫 책으로 마가복음은 어떠세요?';$('ctb').dataset.b=c||'mrk'}
@@ -294,16 +414,44 @@ d.innerHTML=`<div class="dh" style="background:${G[b.g][1]}">${IC[b.g]}<div><h2 
 <div class="rowb"><button data-s="${c}" aria-pressed="${!!s.s}">${s.s?'담았음':'서재에 담기'}</button><button id="dn" aria-pressed="${!!s.d}">다 읽음</button></div>
 <div class="two"><div><h3>저자와 배경</h3><p>${b.au}</p><p>${b.bg}</p></div><div><h3>함께 읽을 책</h3><div class="vs">${b.w.map(a=>`<button data-b="${ba[a].c}">${ba[a].n}</button>`).join('')}</div></div></div>
 <div><h3>핵심 본문</h3><div class="vs">${b.k.map(k=>link(b,k)).join('')}</div></div>
-<div class="two"><div><h3>탐구 질문</h3><ul>${b.q.map(q=>`<li>${q}</li>`).join('')}</ul></div><div class="iss"><h3>연구 쟁점</h3><p>${b.r}</p></div></div>
+${P.some(p=>p.b.includes(b.ab))?`<div><h3>이 책에서 만나는 인물</h3><div class="vs">${P.filter(p=>p.b.includes(b.ab)).map(p=>who(p.id)).join('')}</div></div>`:''}<div class="two"><div><h3>탐구 질문</h3><ul>${b.q.map(q=>`<li>${q}</li>`).join('')}</ul></div><div class="iss"><h3>연구 쟁점</h3><p>${b.r}</p></div></div>
 <div class="nt"><h3 style="margin:0">내 노트</h3>${[['o','관찰','본문에 실제로 무엇이 쓰여 있나요?'],['i','해석','처음 독자에게 무슨 뜻이었나요?'],['a','적용','이번 주에 할 한 가지는 무엇인가요?']].map(([k,n,h])=>`<label for="n-${k}">${n} <span>${h}</span><textarea id="n-${k}" data-n="${k}">${esc(s[k])}</textarea></label>`).join('')}<p id="sv" style="font-size:14px;color:var(--soft)">노트는 이 기기에만 저장됩니다.</p><div class="rowb"><button id="nshare">내 노트를 나눔 글로 보내기</button></div></div>
 <div><h3>AI에게 맡길 프롬프트</h3><div class="rowb" id="pr">${PR.map((p,i)=>`<button data-p="${i}">${p[0]}</button>`).join('')}<button class="sun" id="pc">복사</button></div><textarea id="pt" aria-label="프롬프트"></textarea></div><div class="rowb" style="justify-content:space-between"><button data-b="${B[(b.i+65)%66].c}">이전: ${B[(b.i+65)%66].n}</button><button data-b="${B[(b.i+1)%66].c}">다음: ${B[(b.i+1)%66].n}</button></div></div>`;
 prm();if(!d.open)d.showModal();d.scrollTop=0;if(location.hash!=='#book-'+c)history.replaceState(null,'','#book-'+c)}
 const prm=()=>{$('pt').value=PR[pi][1](by[cur]);document.querySelectorAll('[data-p]').forEach(e=>e.setAttribute('aria-pressed',+e.dataset.p===pi))};
-$('d').addEventListener('close',()=>{cur=null;if(location.hash.startsWith('#book-'))history.replaceState(null,'','#'+view);all()});
+const plink=k=>{const m=k.match(/^(\S+) (.+)$/);return link(ba[m[1]],m[2])};
+const PPR=p=>`성경 인물 '${p.n}'(${p.r})을 연구하려고 합니다.
+본문: ${p.k.map(k=>k.match(/^\S+ \S+/)[0]).join(', ')}
+1. 본문 순서대로 이 인물의 여정을 표로 정리하세요. (장면 / 선택 / 결과 / 근거 장절)
+2. 처음과 끝에서 달라진 점과 끝내 달라지지 않은 점을 구분하세요.
+3. 주변 인물과의 관계가 이야기에 준 영향을 설명하세요.
+4. 본문에 직접 쓰인 사실, 추론, 후대 전승을 구분해 표시하세요.
+5. 소그룹에서 나눌 질문 3개를 만드세요.
+성경 구절은 장절로만 인용하고, 확실하지 않으면 '확인 필요'라고 쓰세요.`;
+function meet(id){const p=pk(id);if(!p)return;const c='p_'+id,s=S[c]||{},d=$('d'),A=P[(p.i+P.length-1)%P.length],Z=P[(p.i+1)%P.length];cur=c;
+d.innerHTML=`<div class="dh per" style="background:${EC[p.e]}">${face(p)}<div><h2 id="dt">${p.n}</h2><p>${ER[p.e]} · ${p.r}</p></div><button id="x">닫기</button></div><div class="db"><p class="sum">${p.s}</p>
+<div class="rowb"><button data-s="${c}" aria-pressed="${!!s.s}">${s.s?'담았음':'서재에 담기'}</button></div>
+<div><h3>이야기 본문</h3><div class="vs">${p.k.map(plink).join('')}</div></div>
+${p.w.length||p.rv?`<div><h3>관계</h3><div class="vs">${p.w.map(x=>who(x[0],x[1])).join('')}${(p.rv||[]).map(x=>who(x)).join('')}</div></div>`:''}
+<div class="two"><div class="iss"><h3>묵상과 토의 질문</h3><ul>${p.q.map(q=>`<li>${q}</li>`).join('')}</ul></div><div><h3>책으로 읽기</h3><div class="vs">${p.b.map(a=>`<button data-b="${ba[a].c}">${ba[a].n}</button>`).join('')}</div></div></div>
+<div class="nt"><label for="n-o">내 노트 <span>이 사람에게서 무엇을 보았나요? 나와 닮은 점은 무엇인가요?</span><textarea id="n-o" data-n="o">${esc(s.o)}</textarea></label><p id="sv" style="font-size:14px;color:var(--soft)">노트는 이 기기에만 저장됩니다.</p><div class="rowb"><button id="nshare">내 노트를 나눔 글로 보내기</button></div></div>
+<div><h3>AI에게 맡길 인물 연구 프롬프트</h3><button class="sun" id="pc">복사</button><textarea id="pt" aria-label="프롬프트">${PPR(p)}</textarea></div>
+<div class="rowb" style="justify-content:space-between"><button data-w="${A.id}">이전: ${A.n}</button><button data-w="${Z.id}">다음: ${Z.n}</button></div></div>`;
+if(!d.open)d.showModal();d.scrollTop=0;if(location.hash!=='#person-'+id)history.replaceState(null,'','#person-'+id)}
+let pe=-1;
+function folk(){const q=$('pq').value.trim().toLowerCase().split(/\s+/).filter(Boolean),L=P.filter(p=>(pe<0||p.e===pe)&&q.every(w=>[p.n,p.r,p.s,p.k,p.q,ER[p.e],p.b.map(a=>ba[a].n)].join(' ').toLowerCase().includes(w)));
+$('pn').textContent=L.length+'명';$('p0').hidden=!!L.length;
+$('pl').innerHTML=ER.map((e,i)=>{const A=L.filter(p=>p.e===i);return A.length?`<h3 class="era">${e}<small>${A.length}명</small></h3>`+A.map(p=>`<button class="pc ${S['p_'+p.id]?.s?'on':''}" data-w="${p.id}">${face(p).replace('<svg','<svg style="background:'+EC[i]+'33"')}<b>${p.n}</b><small>${p.r}</small></button>`).join(''):''}).join('');
+document.querySelectorAll('[data-e]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.e===pe))}
+$('pe').innerHTML=`<div><b>시대</b><span><button data-e="-1">전체</button>${ER.map((e,i)=>`<button data-e="${i}">${e}</button>`).join('')}</span></div>`;
+$('ln').innerHTML='abraham isaac jacob judah rahab boaz ruth david solomon hezekiah josiah zerubbabel josephnt mary jesus'.split(' ').map(i=>`<button data-w="${i}">${face(pk(i))}${pk(i).n}</button>`).join('');
+$('prs').innerHTML=[['moses','joshua'],['naomi','ruth'],['elijah','elisha'],['mordecai','esther'],['barnabas','mark'],['paul','timothy']].map(([a,b])=>`<span><button data-w="${a}">${pk(a).n}</button>에서<button data-w="${b}">${pk(b).n}</button></span>`).join('');
+$('pq').addEventListener('input',folk);
+$('d').addEventListener('close',()=>{cur=null;if(/^#(book|person)-/.test(location.hash))history.replaceState(null,'','#'+view);all()});
 $('d').addEventListener('input',e=>{const k=e.target.dataset.n;if(k)put(cur,{[k]:e.target.value})});
 
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t){if(e.target===$('d'))$('d').close();return}const D=t.dataset;
-if(D.b)open(D.b);else if(D.s){const v=!S[D.s]?.s;put(D.s,{s:v},1);t.setAttribute('aria-pressed',v);t.textContent=v?'담았음':'서재에 담기';mine();document.querySelector(`.sp[data-b="${D.s}"]`).classList.toggle('on',v)}
+if(D.b)open(D.b);else if(D.w)meet(D.w);else if(D.e){pe=+D.e;folk()}else if(t.id==='pr1')meet(P[Math.floor(Math.random()*P.length)].id);else if(D.s){const v=!S[D.s]?.s;put(D.s,{s:v},1);t.setAttribute('aria-pressed',v);t.textContent=v?'담았음':'서재에 담기';mine();document.querySelector(`.sp[data-b="${D.s}"]`)?.classList.toggle('on',v)}
 else if(D.g){F.g=+D.g;lim=18;list();$('list').scrollIntoView()}
 else if(D.k){F[D.k]=D.k==='t'?D.v:+D.v;lim=18;list()}
 else if(D.p){pi=+D.p;prm()}
@@ -313,11 +461,11 @@ else if(t.id==='more'){lim=66;list()}else if(t.id==='reset'){F={g:-1,l:0,t:'',o:
 else if(t.id==='dove'){const L=B.filter(hit),P=L.length?L:B;open(P[Math.floor(Math.random()*P.length)].c)}});
 $('q').addEventListener('input',e=>{F.q=e.target.value.trim();lim=18;list()});
 $('f').addEventListener('submit',e=>{e.preventDefault();$('list').scrollIntoView()});
-const route=()=>{const m=location.hash.match(/^#book-(\w+)$/);if(m){if(m[1]!==cur)open(m[1])}else{const v=location.hash.slice(1);if($('d').open)$('d').close();show(VW[v]?v:'top')}};
+const route=()=>{const m=location.hash.match(/^#book-(\w+)$/);const w=location.hash.match(/^#person-(\w+)$/);if(m){if(m[1]!==cur)open(m[1])}else if(w){if('p_'+w[1]!==cur)meet(w[1])}else{const v=location.hash.slice(1);if($('d').open)$('d').close();show(VW[v]?v:'top')}};
 addEventListener('hashchange',route);show('top');all();route();
 document.querySelectorAll('.top a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const v=a.getAttribute('href').slice(1);show(v);history.replaceState(null,'','#'+v);if(v===view)scrollTo(0,0)}));
 addEventListener('keydown',e=>{if(e.target.matches('input,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;
-if(cur&&(e.key==='ArrowLeft'||e.key==='ArrowRight'))open(B[(by[cur].i+(e.key==='ArrowLeft'?65:1))%66].c);
+if(cur&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){const k=e.key==='ArrowLeft'?-1:1;PB[cur]?meet(P[(PB[cur].i+k+P.length)%P.length].id):open(B[(by[cur].i+k+66)%66].c)}
 else if(!cur&&e.key==='/'){e.preventDefault();show('top');$('q').focus()}});
 function icon(){const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),r=(f,...a)=>{x.fillStyle=f;x.fillRect(...a)};
 r('#0d4a50',0,0,256,256);r('#9a5a34',0,204,256,52);r('#c98450',0,204,256,8);
@@ -335,8 +483,8 @@ $('shr').onclick=()=>send({title:'성경 66 도서관',text:'성경 66 도서관
 $('dl').onclick=()=>save('성경 연구 노트.md',md(),'text/markdown');
 $('bk').onclick=()=>save('성경 66 도서관 백업.json',JSON.stringify({app:'bible66',notes:S}),'application/json');
 $('rs').onclick=()=>$('rf').click();
-$('rf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=='bible66')throw 0;let n=0;for(const c in j.notes)if(by[c]){const r=j.notes[c],s=x=>typeof x==='string'?x:'';if((+r.t||0)>(S[c]?.t||0)){S[c]={s:!!r.s,d:!!r.d,o:s(r.o),i:s(r.i),a:s(r.a),t:+r.t||0};n++}}keep();all();toast(n+'권의 노트를 불러왔습니다')}catch{toast('이 앱의 백업 파일이 아닙니다')}};
-$('d').addEventListener('click',e=>{if(e.target.id!=='nshare')return;const b=by[cur],s=S[cur]||{};const t=[['관찰',s.o],['해석',s.i],['적용',s.a]].filter(x=>x[1]).map(x=>`[${x[0]}]\n${x[1]}`).join('\n\n');if(!t)return toast('먼저 노트를 적어 주세요');send({text:`${b.n} 나눔\n\n${t}`,url:APP+'#book-'+b.c})});
+$('rf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=='bible66')throw 0;let n=0;for(const c in j.notes)if(ok(c)){const r=j.notes[c],s=x=>typeof x==='string'?x:'';if((+r.t||0)>(S[c]?.t||0)){S[c]={s:!!r.s,d:!!r.d,o:s(r.o),i:s(r.i),a:s(r.a),t:+r.t||0};n++}}keep();all();toast(n+'개의 노트를 불러왔습니다')}catch{toast('이 앱의 백업 파일이 아닙니다')}};
+$('d').addEventListener('click',e=>{if(e.target.id!=='nshare')return;const b=ok(cur),s=S[cur]||{};const t=[[b.id?'묵상':'관찰',s.o],['해석',s.i],['적용',s.a]].filter(x=>x[1]).map(x=>`[${x[0]}]\n${x[1]}`).join('\n\n');if(!t)return toast('먼저 노트를 적어 주세요');send({text:`${b.n} 나눔\n\n${t}`,url:APP+(b.id?'#person-'+b.id:'#book-'+b.c)})});
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script></body></html>
