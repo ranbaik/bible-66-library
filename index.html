@@ -102,8 +102,8 @@ svg.pix{shape-rendering:crispEdges;display:block}
 <h3>약속의 계보: 아브라함에서 예수님까지 (마태복음 1장, 일부)</h3><div class="line" id="ln"></div><h3>믿음을 이어 준 사람들</h3><div class="pairs" id="prs"></div></div></div>
 <div class="in" id="pf"><input id="pq" type="search" placeholder="이름, 별명, 본문 (예: 선지자, 룻, 용서)" aria-label="인물 검색"><div class="fil" id="pe" style="margin-top:12px"></div><div class="pg2" id="pl"></div><p id="p0" hidden>찾는 인물이 없습니다. 다른 낱말로 찾아보세요.</p></div></section>
 
-<style>
-#years{--ok:#1b6b45;--mix:#b07a00;--bad:#a8263c;--non:#6b6b6b}.yt{background:#0f3d5c;color:#fff;padding-block:clamp(28px,4vw,48px)}.yt .hd p{color:#fff}
+<style>/* 평가 색 */
+:root{--ok:#1b6b45;--mix:#b07a00;--bad:#a8263c;--non:#6b6b6b}.yt{background:#0f3d5c;color:#fff;padding-block:clamp(28px,4vw,48px)}.yt .hd p{color:#fff}
 .sg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.sg button{background:#fff;color:#2b1a14;border-color:#2b1a14}.sg button[aria-pressed=true]{background:var(--sun);color:#2b1a14}
 .fact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 28px}.fact div{font-size:15px}.fact b{display:block;font:700 34px/1.2 var(--p);color:var(--sun)}
 .key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:14px 0}.key i{display:inline-block;width:16px;height:16px;margin-right:6px;vertical-align:-3px;border:2px solid var(--line)}
@@ -115,7 +115,7 @@ svg.pix{shape-rendering:crispEdges;display:block}
 .ov .evs{height:44px}
 .cmp{margin-top:30px}.ch,.cr{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.ch{position:sticky;top:64px;z-index:3}.ch h3{background:#1f4f9a;color:#fff;padding:10px 12px;font-size:17px}.ch h3+h3{background:#5a2f6b}
 .cr{border-bottom:3px solid var(--line);padding:10px 0;align-items:start}.cr>div{display:grid;gap:8px}.cr p{font-size:14px;color:var(--soft);padding:8px 2px}
-.kg{width:100%;display:grid;grid-template-columns:12px 1fr;gap:0 10px;padding:0;text-align:left;justify-content:stretch;align-items:stretch;box-shadow:none}.kg>i{display:block}.kg>span{padding:8px 8px 9px 0;display:grid;gap:2px}.kg b{font-size:17px}.kg small{font:14px/1.45 'IBM Plex Sans KR',sans-serif;color:var(--soft)}
+.kg{width:100%;display:grid;grid-template-columns:12px 1fr;gap:0 10px;padding:0;text-align:left;justify-content:stretch;align-items:stretch;box-shadow:none}.kg>i{display:block}.kg>span{padding:8px 8px 9px 0;display:grid;align-content:start;gap:2px}.kg b{font-size:17px}.kg small{font:14px/1.45 'IBM Plex Sans KR',sans-serif;color:var(--soft)}
 .bdg{font:700 13px/1 var(--p);color:#fff;padding:5px 7px;justify-self:start;display:inline-block}
 .kg.dim{opacity:.28}.foe{display:grid;gap:3px;margin-top:5px;font:14px/1.4 'IBM Plex Sans KR',sans-serif}.foe i{font:700 13px/1 var(--p);color:#fff;padding:3px 5px;margin-right:6px;display:inline-block}
 .nf{margin-top:28px}.nf h3{font-size:20px;margin-bottom:10px}.nf button{font-size:14px;padding:6px 10px}.nf p{font-size:14px;color:var(--soft);margin-top:8px}
