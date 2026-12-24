@@ -117,6 +117,9 @@ svg.pix{shape-rendering:crispEdges;display:block}
 .cr{border-bottom:3px solid var(--line);padding:10px 0;align-items:start}.cr>div{display:grid;gap:8px}.cr p{font-size:14px;color:var(--soft);padding:8px 2px}
 .kg{width:100%;display:grid;grid-template-columns:12px 1fr;gap:0 10px;padding:0;text-align:left;justify-content:stretch;align-items:stretch;box-shadow:none}.kg>i{display:block}.kg>span{padding:8px 8px 9px 0;display:grid;gap:2px}.kg b{font-size:17px}.kg small{font:14px/1.45 'IBM Plex Sans KR',sans-serif;color:var(--soft)}
 .bdg{font:700 13px/1 var(--p);color:#fff;padding:5px 7px;justify-self:start;display:inline-block}
+.kg.dim{opacity:.28}.foe{display:grid;gap:3px;margin-top:5px;font:14px/1.4 'IBM Plex Sans KR',sans-serif}.foe i{font:700 13px/1 var(--p);color:#fff;padding:3px 5px;margin-right:6px;display:inline-block}
+.nf{margin-top:28px}.nf h3{font-size:20px;margin-bottom:10px}.nf button{font-size:14px;padding:6px 10px}.nf p{font-size:14px;color:var(--soft);margin-top:8px}
+.wr{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}.wr .bdg{margin-top:8px}.wr p{margin-bottom:6px}.wr p button{font-size:15px;min-height:38px;padding:4px 10px}
 .un{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:10px}@media(max-width:640px){.un{grid-template-columns:1fr}.ch,.cr{gap:0 8px}.kg{gap:0 7px}}
 .fall{background:var(--red);color:#fff;padding:12px 14px;font:16px/1.5 var(--p);margin:10px 0}
 .gt{margin-bottom:30px}.gt h3{font-size:20px;margin-bottom:8px}.ax{position:relative;height:24px;margin-left:158px;font-size:13px;color:var(--soft)}.ax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
@@ -128,7 +131,7 @@ svg.pix{shape-rendering:crispEdges;display:block}
 .src{font-size:14px;color:var(--soft);margin-top:24px;max-width:75ch}
 </style>
 <section id="years"><div class="yt"><div class="in"><div class="hd"><h2>성경 연대표</h2><p>왕들의 통치와 평가, 선지자와 제자들의 활동을 같은 시간축에 놓았습니다.</p></div><div class="sg" id="sg"></div><div class="fact" id="fc"></div></div></div>
-<div class="in" style="padding-block:28px 48px"><div id="yb"></div><p class="src">구약 왕의 연대는 에드윈 틸레(Thiele)의 연대를 단독 통치 기준으로 적었고 1-2년의 차이가 있을 수 있습니다. 올브라이트, 갈릴 등 다른 학자의 연대와는 10년 넘게 다른 왕도 있습니다. 성경의 재위 연수에는 공동 통치가 들어가 연대 차이와 다를 수 있습니다. 신약 연대는 대부분 근삿값이며, 열두 제자의 마지막은 야고보와 가룟 유다 말고는 후대 전승입니다.</p></div></section>
+<div class="in" style="padding-block:28px 48px"><div id="yb"></div><p class="src">‘조공’은 재물을 바치거나 도움을 청한 경우입니다. 아람 왕들의 연대와 이름 구분은 자료마다 다릅니다. 구약 왕의 연대는 에드윈 틸레(Thiele)의 연대를 단독 통치 기준으로 적었고 1-2년의 차이가 있을 수 있습니다. 올브라이트, 갈릴 등 다른 학자의 연대와는 10년 넘게 다른 왕도 있습니다. 성경의 재위 연수에는 공동 통치가 들어가 연대 차이와 다를 수 있습니다. 신약 연대는 대부분 근삿값이며, 열두 제자의 마지막은 야고보와 가룟 유다 말고는 후대 전승입니다.</p></div></section>
 
 <style>
 .tp{background:var(--red);color:#fff}.tp .hd p{color:#fff}
@@ -521,8 +524,17 @@ zedekiah|시드기야|s|-597|-586|11년|b|왕하 24:19|바벨론을 배반했다
 const N=`D|제국의 왕|sheshonq|시삭(이집트)|-945|-924|b|보통 셰숑크 1세로 봅니다. 르호보암 5년에 예루살렘을 칩니다.|왕상 14:25-26 예루살렘 침입|
 D|제국의 왕|shal3|살만에셀 3세(앗수르)|-859|-824|a|성경에는 나오지 않지만 그의 기록에 아합과 예후가 등장합니다. 카르카르 전투는 기원전 853년입니다.||
 D|제국의 왕|tiglath|디글랏 빌레셀 3세(앗수르)|-745|-727|a|‘불’이라고도 불리며 북이스라엘 북부를 빼앗습니다.|왕하 15:19-29 침입|
-D|제국의 왕|sargon|사르곤 2세(앗수르)|-722|-705|a|사마리아 함락과 주민 이주에 관련됩니다. 포위를 시작한 왕은 살만에셀 5세(기원전 727-722)입니다.|사 20:1 아스돗|
+D|제국의 왕|shal5|살만에셀 5세(앗수르)|-727|-722|a|호세아가 배반하자 사마리아를 세 해 동안 에워쌉니다.|왕하 17:3-6 사마리아 포위|
+D|제국의 왕|sargon|사르곤 2세(앗수르)|-722|-705|a|자기 기록에서 사마리아를 함락하고 주민을 옮겼다고 합니다.|사 20:1 아스돗;왕하 17:6 이주|
 D|제국의 왕|sennacherib|산헤립(앗수르)|-705|-681|a|기원전 701년 유다의 성읍들을 치고 예루살렘을 에워쌉니다.|왕하 18:13-19:37 예루살렘 포위|
+D|제국의 왕|esar|에살핫돈(앗수르)|-681|-669|a|므낫세에게 조공을 받았다고 그의 기록에 나옵니다.|왕하 19:37 즉위;스 4:2 이주민의 기억|
+D|제국의 왕|ashur|아슈르바니팔(앗수르)|-669|-631|a|에스라 4장의 ‘오스납발’로 보는 견해가 많습니다. 그의 기록에도 므낫세가 나옵니다.|스 4:10 오스납발|
+D|제국의 왕|benh1|벤하닷 1세(아람)|-900|-865|b|아사의 은을 받고 바아사를 칩니다. 시작한 해는 확실하지 않아, 아사와 바아사의 시대에 맞춰 어림했습니다.|왕상 15:18-20 동맹을 바꾸다|
+D|제국의 왕|benh2|벤하닷 2세(아람)|-865|-842|b|앗수르 기록의 하닷에셀로 보는 견해가 많습니다. 벤하닷이라는 이름의 왕이 몇 명인지는 논의가 있습니다.|왕상 20:1-34 아합과 전쟁;왕하 8:7-15 죽음|
+D|제국의 왕|hazael|하사엘(아람)|-842|-796|b|벤하닷을 죽이고 왕이 되어 북이스라엘과 유다를 모두 괴롭힙니다.|왕하 8:7-15 왕이 되다;왕하 10:32-33 땅을 빼앗다;왕하 12:17-18 예루살렘을 노리다|
+D|제국의 왕|benh3|벤하닷 3세(아람)|-796|-780|b|하사엘의 아들로, 요아스에게 세 번 집니다. 끝난 해는 자료마다 다릅니다.|왕하 13:24-25 세 번의 패배|
+D|제국의 왕|rezin|르신(아람)|-754|-732|b|다메섹의 마지막 왕입니다. 베가와 손잡고 유다를 치다가 앗수르에 죽습니다.|왕하 16:5-9 동맹과 최후;사 7:1-9 이사야의 말씀|
+D|제국의 왕|mesha|메사(모압)|-853|-830|b|이스라엘에 양을 바치다가 아합이 죽은 뒤 배반합니다. 그의 승리를 새긴 메사 비문이 남아 있습니다.|왕하 3:4-27 모압 전쟁|
 D|제국의 왕|necho|느고 2세(이집트)|-610|-595|a|므깃도에서 요시야를 죽이고 여호야김을 세웁니다.|왕하 23:29-35 므깃도|
 D|선지자|elijaht|엘리야|-870|-850|b|아합과 아하시야 때 북이스라엘에서 활동합니다.|왕상 17:1-7 첫 등장|elijah
 D|선지자|elishat|엘리사|-850|-797|b|요람부터 요아스 때까지 북이스라엘에서 활동합니다.|왕하 2:1-15 계승|elisha
@@ -595,17 +607,105 @@ const KY={};K.forEach(k=>KY[k.id]=k);const NY={};N.forEach(k=>NY[k.id]=k);
 const EV={g:['정직','lg'],m:['엇갈림','lm'],b:['악','lb'],x:['평가 없음','lx']},DN={u:'통일 왕국',n:'북이스라엘',s:'남유다'};
 const yr=(a,b)=>{const f=x=>x<0?'기원전 '+-x:x+'';return a===b?f(a)+'년':a<0&&b<0?`기원전 ${-a}-${-b}년`:a<0?`기원전 ${-a}년-기원후 ${b}년`:`${a}-${b}년`};
 const ov=(x,y)=>x.a===x.b||y.a===y.b?x.a<=y.b&&y.a<=x.b:x.a<y.b&&y.a<x.b;
-const kc=k=>`<button class="kg" data-y="${k.id}"><i class="${EV[k.v][1]}"></i><span><b>${k.n}</b><small>${yr(k.a,k.b)}<br>재위 ${k.y.replace(/\(.*/,'')}</small><span class="bdg ${EV[k.v][1]}">${EV[k.v][0]}</span></span></button>`;
+const kc=k=>`<button class="kg${yn&&!WR.some(w=>w.k===k.id&&w.na.includes(yn))?' dim':''}" data-y="${k.id}"><i class="${EV[k.v][1]}"></i><span><b>${k.n}</b><small>${yr(k.a,k.b)}<br>재위 ${k.y.replace(/\(.*/,'')}</small><span class="bdg ${EV[k.v][1]}">${EV[k.v][0]}</span>${(L=>L.length?`<span class="foe">${L.map(w=>`<span><i class="${RS[w.r][1]}">${RS[w.r][0]}</i>${wn(w)}</span>`).join('')}</span>`:'')(WR.filter(w=>w.k===k.id))}</span></button>`;
 const key=`<div class="key">${Object.values(EV).map(e=>`<span><i class="${e[1]}"></i>${e[0]}</span>`).join('')}<span>평가는 열왕기·역대기의 문구를 따랐습니다. ‘엇갈림’은 칭찬과 책망이 함께 뚜렷한 왕입니다.</span></div>`;
-let yp='D';
+let yp='D',yn='';
+/* 전쟁과 대립: 왕|나라|상대|상대 id|결과|내용|본문 */
+const WR=`ksaul|암몬|나하스||w|길르앗 야베스를 구합니다.|삼상 11:1-11
+ksaul|아말렉|아각||w|이겼으나 아각과 좋은 가축을 남겨 책망받습니다.|삼상 15:1-9
+ksaul|블레셋|||l|길보아 산에서 아들들과 함께 죽습니다.|삼상 31:1-7
+kdavid|블레셋|||w|르바임 골짜기에서 두 번 이깁니다.|삼하 5:17-25
+kdavid|모압|||w|모압이 조공을 바칩니다.|삼하 8:2
+kdavid|아람|소바 왕 하닷에셀||w|소바와 다메섹을 이기고 수비대를 둡니다.|삼하 8:3-8
+kdavid|암몬|하눈||w|사신을 모욕한 일로 전쟁이 시작됩니다.|삼하 10:1-14
+kdavid|에돔|||w|에돔에 수비대를 둡니다.|삼하 8:13-14
+ksolomon|에돔|하닷||x|이집트에서 돌아와 솔로몬의 대적이 됩니다.|왕상 11:14-22
+ksolomon|아람|르손||x|다메섹에서 왕이 되어 평생 이스라엘을 괴롭힙니다.|왕상 11:23-25
+jeroboam|남유다|르호보암|rehoboam|x|두 왕 사이에 늘 전쟁이 있었습니다.|왕상 14:30
+jeroboam|남유다|아비야|abijah|l|스마라임 산 싸움에서 크게 집니다.|대하 13:13-20
+nadab|블레셋|||x|깁브돈을 에워싸던 중에 죽습니다.|왕상 15:27
+nadab|나라 안|바아사|baasha|l|반역으로 죽습니다.|왕상 15:27-28
+baasha|남유다|아사|asa|x|라마를 건축해 유다의 길을 막습니다.|왕상 15:16-17
+baasha|아람|벤하닷 1세|benh1|l|북쪽 성읍들을 빼앗기고 라마 건축을 멈춥니다.|왕상 15:20-21
+elah|블레셋|||x|군대는 깁브돈을 치고 있었습니다.|왕상 16:15
+elah|나라 안|시므리|zimri|l|반역으로 죽습니다.|왕상 16:9-10
+zimri|나라 안|오므리|omri|l|성이 함락되자 왕궁에 불을 놓고 죽습니다.|왕상 16:17-18
+omri|나라 안|디브니||w|백성이 둘로 나뉜 끝에 왕위를 굳힙니다.|왕상 16:21-22
+omri|모압|||w|메사 비문은 오므리가 모압을 오래 눌렀다고 적습니다. 뒤에도 모압은 조공을 바칩니다.|왕하 3:4
+omri|아람|||l|아람에게 성읍을 빼앗겼다는 말이 뒤에 나옵니다. 어느 왕 때인지는 논의가 있습니다.|왕상 20:34
+ahab|아람|벤하닷 2세|benh2|w|사마리아와 아벡에서 두 번 이깁니다.|왕상 20:1-34
+ahab|아람|벤하닷 2세|benh2|l|길르앗 라못에서 화살에 맞아 죽습니다.|왕상 22:29-38
+ahab|앗수르|살만에셀 3세|shal3|x|기원전 853년 카르카르에서 여러 나라와 함께 맞섰다고 앗수르 기록에 나옵니다. 성경에는 없습니다.|
+ahaziahn|모압|메사|mesha|x|아합이 죽자 모압이 배반합니다.|왕하 1:1
+joramn|모압|메사|mesha|x|유다, 에돔과 함께 쳤으나 끝맺지 못하고 돌아옵니다.|왕하 3:4-27
+joramn|아람|벤하닷 2세|benh2|x|사마리아가 포위되어 굶주리다가 아람 군대가 달아납니다.|왕하 6:24-7:16
+joramn|아람|하사엘|hazael|l|길르앗 라못에서 다칩니다.|왕하 8:28-29
+joramn|나라 안|예후|jehu|l|반역으로 죽습니다.|왕하 9:21-26
+jehu|아람|하사엘|hazael|l|요단 동쪽 땅을 빼앗깁니다.|왕하 10:32-33
+jehu|앗수르|살만에셀 3세|shal3|t|조공을 바치는 모습이 앗수르의 검은 오벨리스크에 새겨져 있습니다. 성경에는 없습니다.|
+jehoahazn|아람|하사엘과 벤하닷 3세|hazael|l|군대가 거의 남지 않을 만큼 시달립니다.|왕하 13:3-7
+jehoashn|아람|벤하닷 3세|benh3|w|엘리사의 말대로 세 번 이겨 성읍을 되찾습니다.|왕하 13:24-25
+jehoashn|남유다|아마샤|amaziah|w|벧세메스에서 이기고 예루살렘 성벽을 헙니다.|왕하 14:11-14
+jeroboam2|아람|||w|하맛 어귀까지 땅을 되찾고 다메섹을 얻습니다.|왕하 14:25-28
+zechariah|나라 안|살룸|shallum|l|반역으로 죽습니다.|왕하 15:10
+shallum|나라 안|므나헴|menahem|l|한 달 만에 죽습니다.|왕하 15:14
+menahem|앗수르|불(디글랏 빌레셀 3세)|tiglath|t|은 천 달란트를 바칩니다.|왕하 15:19-20
+pekahiah|나라 안|베가|pekah|l|반역으로 죽습니다.|왕하 15:25
+pekah|남유다|아하스|ahaz|x|아람과 함께 예루살렘을 에워쌌으나 이기지 못합니다.|왕하 16:5
+pekah|앗수르|디글랏 빌레셀 3세|tiglath|l|갈릴리와 길르앗을 빼앗깁니다.|왕하 15:29
+pekah|나라 안|호세아|hoshea|l|반역으로 죽습니다.|왕하 15:30
+hoshea|앗수르|살만에셀 5세|shal5|l|조공을 끊었다가 사마리아가 포위되고 함락됩니다.|왕하 17:3-6
+hoshea|앗수르|사르곤 2세|sargon|l|함락을 마무리하고 주민을 옮겼다고 그의 기록에 나옵니다.|왕하 17:6
+rehoboam|북이스라엘|여로보암 1세|jeroboam|x|두 왕 사이에 늘 전쟁이 있었습니다.|왕상 14:30
+rehoboam|이집트|시삭|sheshonq|l|성전과 왕궁의 보물을 빼앗깁니다.|대하 12:2-9
+abijah|북이스라엘|여로보암 1세|jeroboam|w|벧엘을 비롯한 성읍을 얻습니다.|대하 13:13-20
+asa|구스|세라||w|마레사에서 큰 군대를 물리칩니다.|대하 14:9-15
+asa|북이스라엘|바아사|baasha|x|아람 왕에게 은을 보내 물러가게 합니다.|왕상 15:16-22
+jehoshaphat|아람|벤하닷 2세|benh2|l|아합을 도와 나갔다가 겨우 목숨을 건집니다.|왕상 22:29-33
+jehoshaphat|모압과 암몬|||w|찬양하는 이들을 앞세웠고, 적들이 서로를 칩니다.|대하 20:1-30
+jehorams|에돔|||l|에돔이 배반해 따로 왕을 세웁니다.|왕하 8:20-22
+jehorams|블레셋과 아라비아|||l|왕궁의 재물과 가족을 빼앗깁니다.|대하 21:16-17
+ahaziahs|아람|하사엘|hazael|x|북이스라엘의 요람을 도와 싸우러 갑니다.|왕하 8:28-29
+ahaziahs|북이스라엘|예후|jehu|l|요람을 찾아갔다가 예후에게 죽습니다.|왕하 9:27
+athaliah|나라 안|제사장 여호야다||l|숨겨 둔 요아스가 왕이 되면서 죽습니다.|왕하 11:12-16
+joash|아람|하사엘|hazael|t|성전 보물을 바쳐 물러가게 합니다.|왕하 12:17-18
+joash|아람|||l|적은 군대에게 크게 집니다.|대하 24:23-24
+joash|나라 안|신복들||l|신복들에게 죽습니다.|왕하 12:20-21
+amaziah|에돔|||w|소금 골짜기에서 이기고 셀라를 얻습니다.|왕하 14:7
+amaziah|북이스라엘|요아스|jehoashn|l|먼저 싸움을 걸었다가 사로잡힙니다.|왕하 14:8-14
+amaziah|나라 안|반역한 무리||l|라기스로 피했으나 죽습니다.|왕하 14:19
+uzziah|블레셋|||w|가드와 아스돗의 성벽을 헙니다.|대하 26:6-7
+uzziah|암몬|||w|암몬이 조공을 바칩니다.|대하 26:8
+jotham|암몬|||w|세 해 동안 조공을 받습니다.|대하 27:5
+jotham|아람|르신|rezin|x|이때부터 르신과 베가가 유다를 치기 시작합니다.|왕하 15:37
+jotham|북이스라엘|베가|pekah|x|이때부터 르신과 베가가 유다를 치기 시작합니다.|왕하 15:37
+ahaz|아람|르신|rezin|l|엘랏을 빼앗기지만 예루살렘은 지킵니다.|왕하 16:5-6
+ahaz|북이스라엘|베가|pekah|l|많은 군사와 포로를 잃습니다. 포로는 선지자 오뎃의 말로 돌아옵니다.|대하 28:5-15
+ahaz|에돔과 블레셋|||l|성읍을 빼앗깁니다.|대하 28:17-18
+ahaz|앗수르|디글랏 빌레셀 3세|tiglath|t|성전의 은금을 보내 도움을 청합니다.|왕하 16:7-9
+hezekiahk|블레셋|||w|가사까지 칩니다.|왕하 18:8
+hezekiahk|앗수르|산헤립|sennacherib|t|성읍들을 빼앗기고 먼저 은금을 바칩니다.|왕하 18:13-16
+hezekiahk|앗수르|산헤립|sennacherib|x|예루살렘이 포위되지만 산헤립이 물러갑니다.|왕하 18:17-19:36
+manasseh|앗수르|앗수르 왕의 군대|esar|l|사로잡혀 바벨론으로 끌려갔다가 돌아옵니다. 에살핫돈 때인지 아슈르바니팔 때인지는 논의가 있습니다.|대하 33:11-13
+amon|나라 안|신복들||l|궁에서 죽습니다.|왕하 21:23
+josiahk|이집트|느고 2세|necho|l|므깃도에서 막아서다가 전사합니다.|왕하 23:29-30
+jehoahazs|이집트|느고 2세|necho|l|석 달 만에 잡혀가 이집트에서 죽습니다.|왕하 23:33-34
+jehoiakim|이집트|느고 2세|necho|t|느고가 세운 왕으로 은금을 바칩니다.|왕하 23:34-35
+jehoiakim|바벨론|느부갓네살|nebu|l|세 해 섬기다가 배반해 침입을 받습니다.|왕하 24:1-2
+jehoiachin|바벨론|느부갓네살|nebu|l|항복하고 바벨론으로 끌려갑니다.|왕하 24:10-16
+zedekiah|바벨론|느부갓네살|nebu|l|배반했다가 예루살렘이 함락되고 사로잡힙니다.|왕하 25:1-7`.split('\n').map(l=>{const a=l.split('|');return{k:a[0],na:a[1],n:a[2],id:a[3],r:a[4],s:a[5],v:a[6]}});
+const RS={w:['이김','lg'],l:['짐','lb'],t:['조공','lm'],x:['맞섬','lx']};
+const NG=['아람','앗수르','바벨론','이집트','블레셋','모압','암몬','에돔','북이스라엘','남유다','나라 안'];
+const wn=w=>w.n?(w.na==='나라 안'?'나라 안: ':w.na+' ')+w.n:w.na;
+const wl=(w,o)=>{const t=o||w,nm=o?KY[w.k].n+' ('+DN[KY[w.k].d]+')':wn(w),id=o?w.k:w.id;return`<div class="wr"><span class="bdg ${RS[w.r][1]}">${o?{w:'짐',l:'이김',t:'조공 받음',x:'맞섬'}[w.r]:RS[w.r][0]}</span><div><p>${id?`<button data-y="${id}">${nm}</button>`:`<b>${nm}</b>`}</p><p>${w.s}</p>${w.v?`<div class="vs">${plink(w.v+' 본문')}</div>`:''}</div></div>`};
 function pack(L){const R=[];L.forEach(x=>{let r=R.find(r=>r[r.length-1].b<=x.a);r?r.push(x):R.push([x])});return R}
-function kings(){const A=-945,Z=-580,W=1404,X=v=>(v-A)/(Z-A)*100,bar=(x,c,st)=>{const w=(x.b-x.a)/(Z-A)*W,t=x.n.replace(/\(.*/,'');return`<button data-y="${x.id}" class="${c}" title="${x.n} ${yr(x.a,x.b)}" aria-label="${x.n} ${yr(x.a,x.b)}" style="left:${X(x.a)}%;width:max(5px,${X(x.b)-X(x.a)}%);${st||''}">${w>=t.length*13+3?t:''}</button>`};
+function kings(){const A=-945,Z=-580,W=1404,X=v=>(v-A)/(Z-A)*100,bar=(x,c,st)=>{const w=(x.b-x.a)/(Z-A)*W,t=x.n.replace(/\(.*/,'');return`<button data-y="${x.id}" class="${c}" title="${x.n} ${yr(x.a,x.b)}" aria-label="${x.n} ${yr(x.a,x.b)}" style="left:${X(x.a)}%;width:max(5px,${X(x.b)-X(x.a)}%);${st||''}${KY[x.id]&&yn&&!WR.some(w=>w.k===x.id&&w.na.includes(yn))?';opacity:.2':''}">${w>=t.length*13+3?t:''}</button>`};
 const row=(n,L,c,st)=>`<div class="ln2"><span>${n}</span>${L.map(x=>bar(x,c?c(x):'',st)).join('')}</div>`,by=d=>K.filter(k=>k.d===d),D=N.filter(x=>x.t==='D').sort((a,b)=>a.a-b.a);
 let s=`<h3 style="font-size:20px;margin-bottom:8px">한눈에 보기</h3>${key}<div class="ov" tabindex="0" aria-label="분열 왕국 시간축, 옆으로 밀어 보기"><div><div style="position:absolute;inset:0 12px 0 84px">`;
 for(let y=-940;y<=-580;y+=40)s+=`<div class="tick" style="left:${X(y)}%"><span>${-y}</span></div>`;
 [[-931,'931 왕국 분열'],[-841,'841 예후의 반란'],[-722,'722 사마리아 함락'],[-701,'701 산헤립 침공'],[-586,'586 예루살렘 함락']].forEach(([y,t],i)=>s+=`<div class="tick ev" style="left:${X(y)}%"><span style="${i===2||i===4?'left:auto;right:4px':''}">${t}</span></div>`);
-s+='</div>'+row('북이스라엘',by('n'),k=>EV[k.v][1])+row('남유다',by('s'),k=>EV[k.v][1])+pack(D.filter(x=>x.g==='선지자')).map((L,i)=>row(i?'':'선지자',L,0,'background:#5a2f6b')).join('')+row('주변 제국',D.filter(x=>x.g!=='선지자'),0,'background:#57483f')+'<div class="evs"></div></div></div>';
-s+=`<div class="cmp"><h3 style="font-size:20px;margin-bottom:10px">통일 왕국</h3><div class="un">${by('u').map(kc).join('')}</div><div class="fall">기원전 931년 무렵, 나라가 둘로 나뉩니다</div><div class="ch"><h3>북이스라엘</h3><h3>남유다</h3></div>`;
+s+='</div>'+row('북이스라엘',by('n'),k=>EV[k.v][1])+row('남유다',by('s'),k=>EV[k.v][1])+pack(D.filter(x=>x.g==='선지자')).map((L,i)=>row(i?'':'선지자',L,0,'background:#5a2f6b')).join('')+[['아람','(아람)','#0d6470'],['앗수르','(앗수르)','#57483f'],['이집트','(이집트)','#7c5a10']].map(([n,q,c])=>row(n,D.filter(x=>x.n.endsWith(q)),0,'background:'+c)).join('')+`<div class="ln2"><span style="font-size:13px">모압·바벨론</span>${bar(NY.mesha,'','background:#8a5230')}${bar({...NY.nebu,b:-581},'','background:#2b1a14')}</div>`+'<div class="evs"></div></div></div>';
+s+=`<div class="nf"><h3>맞선 나라로 찾기</h3><div class="rowb"><button data-yn="" aria-pressed="${!yn}">전체</button>${NG.map(n=>`<button data-yn="${n}" aria-pressed="${n===yn}">${n==='나라 안'?'나라 안의 반역':n} ${new Set(WR.filter(w=>w.na.includes(n)).map(w=>w.k)).size}</button>`).join('')}</div><p>숫자는 그 나라와 맞선 왕의 수입니다. 나라를 고르면 관계없는 왕이 흐려집니다.</p></div><div class="cmp"><h3 style="font-size:20px;margin-bottom:10px">통일 왕국</h3><div class="un">${by('u').map(kc).join('')}</div><div class="fall">기원전 931년 무렵, 나라가 둘로 나뉩니다</div><div class="ch"><h3>북이스라엘</h3><h3>남유다</h3></div>`;
 by('s').forEach(j=>{const L=by('n').filter(k=>k.j===j.id),c=by('n').filter(k=>!L.includes(k)&&ov(k,j)&&k.a<=j.a);
 s+=`<div class="cr"><div>${c.length?`<p>${c.map(k=>k.n).join(', ')} 통치 중</p>`:''}${L.map(kc).join('')}${!L.length&&!c.length?`<p>${j.a>=-716?'나라가 없어진 뒤':''}</p>`:''}</div><div>${kc(j)}</div></div>`;
 if(j.id==='ahaz')s+='<div class="fall">기원전 722년 무렵, 앗수르가 사마리아를 함락합니다(왕하 17장)</div>';if(j.id==='zedekiah')s+='<div class="fall">기원전 586년, 바벨론이 예루살렘과 성전을 무너뜨립니다(왕하 25장)</div>'});
@@ -623,18 +723,18 @@ $('fc').innerHTML=(yp==='D'?[[`${c('n','g')} / ${q('n')}`,'북이스라엘에서
 $('yb').innerHTML=yp==='D'?kings():rows(yp)}
 function reign(id){const k=KY[id],x=NY[id],o=k||x;if(!o)return;cur=null;const d=$('d'),names=L=>L.map(z=>`<button data-y="${z.id}">${z.n}</button>`).join(''),sec=(t,L)=>L.length?`<div><h3>${t}</h3><div class="vs">${names(L)}</div></div>`:'';
 const col=k?{g:'#1b6b45',m:'#8a5f00',b:'#a8263c',x:'#5b5b5b'}[k.v]:x.t==='D'?(x.g==='선지자'?'#5a2f6b':'#57483f'):GC[x.g];
-let m;if(k)m=(k.d==='u'?'':sec(k.d==='n'?'같은 때 남유다 왕':'같은 때 북이스라엘 왕',K.filter(z=>z.d!==k.d&&z.d!=='u'&&ov(z,k))))+sec('같은 때 활동한 선지자',N.filter(z=>z.t==='D'&&z.g==='선지자'&&ov(z,k)))+sec('같은 때의 주변 왕',N.filter(z=>(z.t==='D'&&z.g!=='선지자'||z.id==='nebu')&&ov(z,k)));
+let m;if(k)m=(k.d==='u'?'':sec(k.d==='n'?'같은 때 남유다 왕':'같은 때 북이스라엘 왕',K.filter(z=>z.d!==k.d&&z.d!=='u'&&ov(z,k))))+sec('같은 때 활동한 선지자',N.filter(z=>z.t==='D'&&z.g==='선지자'&&ov(z,k)))+sec('같은 때 다른 나라 왕',N.filter(z=>(z.t==='D'&&z.g!=='선지자'||z.id==='nebu')&&ov(z,k)));
 else if(x.t==='D')m=sec('같은 때 북이스라엘 왕',K.filter(z=>z.d==='n'&&ov(z,x)))+sec('같은 때 남유다 왕',K.filter(z=>z.d==='s'&&ov(z,x)));
 else m=[...new Set(N.filter(z=>z.t===x.t).map(z=>z.g))].filter(g=>g!=='열두 제자'&&g!=='초대교회의 일꾼').map(g=>sec('같은 때: '+g,N.filter(z=>z.t===x.t&&z.g===g&&z!==x&&ov(z,x)))).join('');
 d.innerHTML=`<div class="dh" style="background:${col};grid-template-columns:1fr auto"><div><h2 id="dt">${o.n}</h2><p>${k?DN[k.d]+' · '+(k.d==='u'?'약 ':'')+yr(k.a,k.b)+' · 재위 '+k.y:x.g+' · '+when(x)}</p></div><button id="x">닫기</button></div><div class="db"><p class="sum">${o.s}</p>
 ${k?`<div class="iss"><h3>성경의 평가: ${EV[k.v][0]}</h3><div class="vs">${plink(k.vr+' 근거 본문')}</div>${k.o?`<p style="margin-top:10px">${k.o}</p>`:''}</div>`:''}
-${o.k.length?`<div><h3>관련 본문</h3><div class="vs">${o.k.map(plink).join('')}</div></div>`:''}${m}${o.p?`<div><h3>인물로 더 보기</h3><div class="vs">${who(o.p)}</div></div>`:''}</div>`;
+${(L=>L.length?`<div><h3>${k?'대립한 나라와 왕':'맞선 이스라엘과 유다의 왕'}</h3>${L.map(w=>wl(w,!k)).join('')}</div>`:'')(WR.filter(w=>k?w.k===id:w.id===id||id==='benh3'&&w.k==='jehoahazn'||id==='ashur'&&w.k==='manasseh'))}${o.k.length?`<div><h3>관련 본문</h3><div class="vs">${o.k.map(plink).join('')}</div></div>`:''}${m}${o.p?`<div><h3>인물로 더 보기</h3><div class="vs">${who(o.p)}</div></div>`:''}</div>`;
 if(!d.open)d.showModal();d.scrollTop=0;if(location.hash!=='#time-'+id)history.replaceState(null,'','#time-'+id)}
 $('d').addEventListener('close',()=>{cur=null;if(/^#(book|person|time)-/.test(location.hash))history.replaceState(null,'','#'+view);all()});
 $('d').addEventListener('input',e=>{const k=e.target.dataset.n;if(k)put(cur,{[k]:e.target.value})});
 
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t){if(e.target===$('d'))$('d').close();return}const D=t.dataset;
-if(D.b)open(D.b);else if(D.w)meet(D.w);else if(D.y)reign(D.y);else if(D.yp){yp=D.yp;years()}else if(D.e){pe=+D.e;folk()}else if(t.id==='pr1')meet(P[Math.floor(Math.random()*P.length)].id);else if(D.s){const v=!S[D.s]?.s;put(D.s,{s:v},1);t.setAttribute('aria-pressed',v);t.textContent=v?'담았음':'서재에 담기';mine();document.querySelector(`.sp[data-b="${D.s}"]`)?.classList.toggle('on',v)}
+if(D.b)open(D.b);else if(D.w)meet(D.w);else if(D.y)reign(D.y);else if('yn'in D){yn=D.yn;const y=scrollY;years();scrollTo(0,y)}else if(D.yp){yp=D.yp;years()}else if(D.e){pe=+D.e;folk()}else if(t.id==='pr1')meet(P[Math.floor(Math.random()*P.length)].id);else if(D.s){const v=!S[D.s]?.s;put(D.s,{s:v},1);t.setAttribute('aria-pressed',v);t.textContent=v?'담았음':'서재에 담기';mine();document.querySelector(`.sp[data-b="${D.s}"]`)?.classList.toggle('on',v)}
 else if(D.g){F.g=+D.g;lim=18;list();$('list').scrollIntoView()}
 else if(D.k){F[D.k]=D.k==='t'?D.v:+D.v;lim=18;list()}
 else if(D.p){pi=+D.p;prm()}
