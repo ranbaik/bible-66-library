@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>성경 66 도서관</title>
+<title>Logos Lab</title>
 <meta name="description" content="성경 66권과 인물, 왕과 제자들의 연대, 핵심 본문, 탐구 질문을 서가에서 꺼내 보고 나만의 노트를 남기는 성경공부 앱입니다.">
-<meta property="og:type" content="website"><meta property="og:title" content="성경 66 도서관"><meta property="og:description" content="성경 66권과 인물, 왕과 제자들의 연대, 핵심 본문, 탐구 질문을 서가에서 꺼내 보고 나만의 노트를 남기는 성경공부 앱입니다."><meta property="og:url" content="https://ranbaik.github.io/bible-66-library/"><meta property="og:image" content="https://ranbaik.github.io/bible-66-library/og.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#6b3a20"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="성경 66 도서관">
+<meta property="og:type" content="website"><meta property="og:title" content="Logos Lab"><meta property="og:description" content="성경 66권과 인물, 왕과 제자들의 연대, 핵심 본문, 탐구 질문을 서가에서 꺼내 보고 나만의 노트를 남기는 성경공부 앱입니다."><meta property="og:url" content="https://ranbaik.github.io/bible-66-library/"><meta property="og:image" content="https://ranbaik.github.io/bible-66-library/og.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#6b3a20"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Logos Lab">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
 
@@ -37,7 +37,7 @@ svg.pix{shape-rendering:crispEdges;display:block}
 [hidden]{display:none!important}
 @media(max-width:1000px){.top{padding:0}.top>.in{flex:1;padding-right:12px}.tabs{position:fixed;inset:auto 0 0;background:var(--wood2);border-top:4px solid #3c1d0e;padding:0;margin:0;z-index:6}.tabs a{flex:1;flex-direction:column;gap:4px;padding:8px 2px;justify-content:center;font-size:13px;min-height:58px}.tabs a b{position:absolute;top:4px;left:calc(50% + 12px);line-height:1;background:var(--red);color:#fff;padding:2px 5px}.tabs a{position:relative}.tabs{padding-bottom:env(safe-area-inset-bottom)}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}#toast{bottom:80px}}
 </style>
-<header class="top"><div class="in"><a class="name" href="#top">성경 66 도서관</a><button class="sun" id="inst">앱 설치</button><button id="shr">공유</button></div>
+<header class="top"><div class="in"><a class="name" href="#top">Logos Lab</a><button class="sun" id="inst">앱 설치</button><button id="shr">공유</button></div>
 <nav class="tabs" aria-label="화면"><a href="#top"><i data-ti="3"></i>서가</a><a href="#people"><i data-ti="p"></i>인물</a><a href="#years"><i data-ti="1"></i>연대</a><a href="#topics"><i data-ti="9"></i>주제</a><a href="#method"><i data-ti="8"></i>공부</a><a href="#my"><i data-ti="0"></i>서재 <b id="cnt">0</b></a></nav></header>
 
 <style>
@@ -762,9 +762,9 @@ if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)$('inst
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});addEventListener('appinstalled',()=>$('inst').hidden=true);
 $('inst').onclick=async()=>{if(ask){ask.prompt();await ask.userChoice;ask=null}else $('h').showModal()};
 $('hx').onclick=()=>$('h').close();
-$('shr').onclick=()=>send({title:'성경 66 도서관',text:'성경 66 도서관에서 함께 말씀을 공부해요.',url:APP});
+$('shr').onclick=()=>send({title:'Logos Lab',text:'Logos Lab에서 함께 말씀을 공부해요.',url:APP});
 $('dl').onclick=()=>save('성경 연구 노트.md',md(),'text/markdown');
-$('bk').onclick=()=>save('성경 66 도서관 백업.json',JSON.stringify({app:'bible66',notes:S}),'application/json');
+$('bk').onclick=()=>save('Logos Lab 백업.json',JSON.stringify({app:'bible66',notes:S}),'application/json');
 $('rs').onclick=()=>$('rf').click();
 $('rf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=='bible66')throw 0;let n=0;for(const c in j.notes)if(ok(c)){const r=j.notes[c],s=x=>typeof x==='string'?x:'';if((+r.t||0)>(S[c]?.t||0)){S[c]={s:!!r.s,d:!!r.d,o:s(r.o),i:s(r.i),a:s(r.a),t:+r.t||0};n++}}keep();all();toast(n+'개의 노트를 불러왔습니다')}catch{toast('이 앱의 백업 파일이 아닙니다')}};
 $('d').addEventListener('click',e=>{if(e.target.id!=='nshare')return;const b=ok(cur),s=S[cur]||{};const t=[[b.id?'묵상':'관찰',s.o],['해석',s.i],['적용',s.a]].filter(x=>x[1]).map(x=>`[${x[0]}]\n${x[1]}`).join('\n\n');if(!t)return toast('먼저 노트를 적어 주세요');send({text:`${b.n} 나눔\n\n${t}`,url:APP+(b.id?'#person-'+b.id:'#book-'+b.c)})});
