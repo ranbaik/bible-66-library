@@ -12,4 +12,4 @@
 
 Settings > Pages > Source를 ‘Deploy from a branch’, Branch를 `main`, 폴더를 `/ (root)`로 고르고 저장합니다.
 
-글꼴: Galmuri (SIL Open Font License, `fonts/Galmuri-LICENSE.txt`)
+글꼴: Jua 주아체 (SIL Open Font License, `fonts/Jua-LICENSE.txt`)
